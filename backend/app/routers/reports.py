@@ -21,6 +21,9 @@ from app.schemas.reports import (
     WardResponse,
 )
 from app.schemas.officer import AssignmentRequest, DepartmentResponse, PriorityRequest, StaffResponse, StatusChangeRequest
+from app.schemas.staff import StaffStatusRequest
+from app.schemas.notifications import NotificationListResponse, NotificationResponse
+from app.models import ReportAttachment
 from app.services.report_service import ReportError, ReportService
 
 
@@ -214,3 +217,126 @@ def department_staff(
     user=Depends(require_roles("OFFICER", "ADMIN")),
 ):
     return [StaffResponse.model_validate(row) for row in ReportService(db).list_staff(department_id)]
+
+
+@router.get("/api/v1/staff/tasks", response_model=ReportListResponse)
+def staff_tasks(
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(require_roles("STAFF")),
+    page: int = 1,
+    page_size: int = 20,
+):
+    service = ReportService(db)
+    try:
+        items = service.list_staff_tasks(user)
+    except ReportError as error:
+        raise_report_error(error)
+    page = max(page, 1)
+    page_size = min(max(page_size, 1), 100)
+    start = (page - 1) * page_size
+    paged = items[start:start + page_size]
+    return ReportListResponse(
+        items=[ReportResponse.model_validate(row) for row in paged],
+        page=page,
+        page_size=page_size,
+        total=len(items),
+    )
+
+
+@router.patch("/api/v1/staff/reports/{report_id}/status", response_model=ReportResponse)
+def staff_change_status(
+    report_id: int,
+    payload: StaffStatusRequest,
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(require_roles("STAFF")),
+):
+    try:
+        report = ReportService(db).staff_change_status(report_id, user, payload.status, payload.remark)
+        return ReportResponse.model_validate(report)
+    except ReportError as error:
+        raise_report_error(error)
+
+
+@router.post("/api/v1/staff/reports/{report_id}/proof", response_model=ReportAttachmentResponse)
+async def upload_proof(
+    report_id: int,
+    file: Annotated[UploadFile, File(...)],
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(require_roles("STAFF")),
+):
+    service = ReportService(db)
+    report = service.repo.get_report(report_id)
+    if report is None:
+        raise_report_error(ReportError(404, "REPORT_NOT_FOUND", "Report was not found"))
+    if service.repo.staff_assignment(report_id, user.id) is None:
+        raise_report_error(ReportError(403, "STAFF_ASSIGNMENT_FORBIDDEN", "This task is not assigned to you"))
+    try:
+        allowed = {"image/jpeg", "image/png"}
+        if file.content_type not in allowed:
+            raise_report_error(ReportError(415, "ATTACHMENT_INVALID_TYPE", "Only JPG and PNG images are allowed"))
+        data = file.file.read()
+        if len(data) > 5 * 1024 * 1024:
+            raise_report_error(ReportError(413, "ATTACHMENT_TOO_LARGE", "Each photo must be 5 MB or less"))
+        import io
+        from PIL import Image
+        try:
+            image = Image.open(io.BytesIO(data))
+            image.verify()
+        except Exception:
+            raise_report_error(ReportError(400, "ATTACHMENT_INVALID_IMAGE", "The uploaded file is not a valid image"))
+        from pathlib import Path
+        from uuid import uuid4
+        upload_dir = Path(__file__).resolve().parents[2] / "uploads"
+        upload_dir.mkdir(parents=True, exist_ok=True)
+        image_format = "JPEG" if file.content_type == "image/jpeg" else "PNG"
+        filename = f"{uuid4().hex}{'.jpg' if image_format == 'JPEG' else '.png'}"
+        target = upload_dir / filename
+        image = Image.open(io.BytesIO(data))
+        image.save(target, format=image_format)
+        attachment = ReportAttachment(
+            report_id=report_id,
+            uploaded_by=user.id,
+            file_path=str(target.relative_to(Path(__file__).resolve().parents[2])),
+            mime_type=file.content_type,
+            size_bytes=len(data),
+            kind="AFTER",
+            created_at=__import__("datetime").datetime.now(__import__("datetime").timezone.utc),
+        )
+        db.add(attachment)
+        db.commit()
+        db.refresh(attachment)
+        return ReportAttachmentResponse.model_validate(attachment)
+    except ReportError as error:
+        raise_report_error(error)
+
+
+@router.get("/api/v1/notifications", response_model=NotificationListResponse)
+def notifications(
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(get_current_user),
+    page: int = 1,
+    page_size: int = 20,
+):
+    page = max(page, 1)
+    page_size = min(max(page_size, 1), 100)
+    items, total, unread = ReportService(db).notifications(user, page, page_size)
+    return NotificationListResponse(
+        items=[NotificationResponse.model_validate(row) for row in items],
+        unread_count=unread,
+        page=page,
+        page_size=page_size,
+        total=total,
+    )
+
+
+@router.patch("/api/v1/notifications/{notification_id}", response_model=NotificationResponse)
+def mark_notification(
+    notification_id: int,
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(get_current_user),
+):
+    try:
+        notification = ReportService(db).mark_notification_read(notification_id, user)
+        return NotificationResponse.model_validate(notification)
+    except ReportError as error:
+        raise_report_error(error)

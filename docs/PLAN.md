@@ -46,9 +46,9 @@
 
 ## Phase 6: Staff and notifications
 
-- [ ] Build task list/detail, progress updates and ON_HOLD reason.
-- [ ] Add resolve proof photos and status history.
-- [ ] Build in-app notifications, unread count and mark-as-read.
+- [x] Build task list/detail, progress updates and ON_HOLD reason.
+- [x] Add resolve proof photos and status history.
+- [x] Build in-app notifications, unread count and mark-as-read (11 backend tests passing).
 
 ## Phase 7: Admin
 

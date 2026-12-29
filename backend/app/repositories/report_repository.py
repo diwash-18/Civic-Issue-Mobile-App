@@ -112,6 +112,51 @@ class ReportRepository(BaseRepository[CivicReport]):
             query = query.where(User.department_id == department_id)
         return list(self._session.scalars(query.order_by(User.full_name)))
 
+    def list_staff_tasks(self, staff_id: int) -> list[CivicReport]:
+        assigned_ids = select(ReportAssignment.report_id).where(
+            ReportAssignment.staff_id == staff_id,
+            ReportAssignment.ended_at == None,
+        )
+        return list(self._session.scalars(
+            select(CivicReport).where(CivicReport.id.in_(assigned_ids)).order_by(CivicReport.updated_at.desc())
+        ))
+
+    def staff_assignment(self, report_id: int, staff_id: int) -> ReportAssignment | None:
+        return self._session.scalar(select(ReportAssignment).where(
+            ReportAssignment.report_id == report_id,
+            ReportAssignment.staff_id == staff_id,
+            ReportAssignment.ended_at == None,
+        ).order_by(ReportAssignment.assigned_at.desc()))
+
+    def list_notifications(self, user_id: int, page: int, page_size: int) -> tuple[list[Notification], int, int]:
+        base = select(Notification).where(Notification.user_id == user_id)
+        total = self._session.scalar(select(func.count()).select_from(Notification).where(Notification.user_id == user_id)) or 0
+        unread = self._session.scalar(select(func.count()).select_from(Notification).where(
+            Notification.user_id == user_id,
+            Notification.is_read == False,
+        )) or 0
+        items = list(self._session.scalars(
+            base.order_by(Notification.created_at.desc()).offset((page - 1) * page_size).limit(page_size)
+        ))
+        return items, total, unread
+
+    def get_notification(self, notification_id: int, user_id: int) -> Notification | None:
+        return self._session.scalar(select(Notification).where(
+            Notification.id == notification_id,
+            Notification.user_id == user_id,
+        ))
+
+    def mark_notification_read(self, notification: Notification) -> Notification:
+        notification.is_read = True
+        self._session.flush()
+        return notification
+
+    def count_after_proof(self, report_id: int) -> int:
+        return self._session.scalar(select(func.count()).select_from(ReportAttachment).where(
+            ReportAttachment.report_id == report_id,
+            ReportAttachment.kind == "AFTER",
+        )) or 0
+
     def get_active_staff(self, staff_id: int, department_id: int) -> User | None:
         return self._session.scalar(select(User).where(
             User.id == staff_id,

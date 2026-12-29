@@ -24,3 +24,10 @@ export function useCreateReport() {
     onSuccess: () => queryClient.invalidateQueries({ queryKey: ['reports'] }),
   });
 }
+
+export function useStaffTasks() {
+  return useQuery({
+    queryKey: ['staffTasks'],
+    queryFn: reportService.staffTasks,
+  });
+}

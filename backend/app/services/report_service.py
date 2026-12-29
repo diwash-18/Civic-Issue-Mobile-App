@@ -215,6 +215,71 @@ class ReportService:
     def list_staff(self, department_id: int | None):
         return self.repo.list_staff(department_id)
 
+    def list_staff_tasks(self, user) -> list[CivicReport]:
+        if user.role != "STAFF":
+            raise ReportError(403, "STAFF_ONLY", "Only department staff can view tasks")
+        return self.repo.list_staff_tasks(user.id)
+
+    def staff_change_status(self, report_id: int, user, new_status: str, remark: str | None) -> CivicReport:
+        if user.role != "STAFF":
+            raise ReportError(403, "STAFF_ONLY", "Only department staff can update assigned tasks")
+        report = self.repo.get_report(report_id)
+        if report is None:
+            raise ReportError(404, "REPORT_NOT_FOUND", "Report was not found")
+        assignment = self.repo.staff_assignment(report_id, user.id)
+        if assignment is None:
+            raise ReportError(403, "STAFF_ASSIGNMENT_FORBIDDEN", "This task is not assigned to you")
+
+        allowed = {
+            "ASSIGNED": {"IN_PROGRESS", "ON_HOLD"},
+            "IN_PROGRESS": {"ON_HOLD", "RESOLVED"},
+            "ON_HOLD": {"IN_PROGRESS"},
+        }
+        if new_status not in allowed.get(report.status, set()):
+            raise ReportError(409, "REPORT_TRANSITION_CONFLICT", f"{report.status} cannot change to {new_status}")
+        if new_status in {"ON_HOLD", "RESOLVED"} and not (remark and remark.strip()):
+            raise ReportError(422, "REPORT_REMARK_REQUIRED", f"{new_status} requires a remark")
+        if new_status == "RESOLVED" and self.repo.count_after_proof(report_id) < 1:
+            raise ReportError(409, "PROOF_REQUIRED", "Resolve requires at least one AFTER proof photo")
+
+        old_status = report.status
+        report.status = new_status
+        report.updated_at = datetime.now(timezone.utc)
+        if new_status == "RESOLVED":
+            report.resolved_at = datetime.now(timezone.utc)
+        now = datetime.now(timezone.utc)
+        self.repo.add_history(ReportStatusHistory(
+            report_id=report.id,
+            old_status=old_status,
+            new_status=new_status,
+            changed_by=user.id,
+            remark=remark.strip() if remark else None,
+            changed_at=now,
+        ))
+        self.repo.add_notification(Notification(
+            user_id=report.citizen_id,
+            report_id=report.id,
+            message=f"{report.ref_code} status changed to {new_status}",
+            is_read=False,
+            created_at=now,
+        ))
+        self.session.commit()
+        self.session.refresh(report)
+        return report
+
+    def notifications(self, user, page: int, page_size: int):
+        items, total, unread = self.repo.list_notifications(user.id, page, page_size)
+        return items, total, unread
+
+    def mark_notification_read(self, notification_id: int, user):
+        notification = self.repo.get_notification(notification_id, user.id)
+        if notification is None:
+            raise ReportError(404, "NOTIFICATION_NOT_FOUND", "Notification was not found")
+        notification = self.repo.mark_notification_read(notification)
+        self.session.commit()
+        self.session.refresh(notification)
+        return notification
+
     def can_support(self, report: CivicReport) -> bool:
         return report.status not in {"CLOSED", "REJECTED"}
 

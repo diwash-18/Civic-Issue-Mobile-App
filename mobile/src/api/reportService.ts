@@ -1,6 +1,6 @@
 import { api } from './client';
 import { mockCategories, mockCreateReport, mockReportDetail, mockReportList, mockWards } from '../mocks/reportMocks';
-import { Category, CreateReportInput, Department, DepartmentStaff, ReportDetail, ReportList, ReportSummary, Ward } from '../types/reports';
+import { Category, CreateReportInput, Department, DepartmentStaff, NotificationList, ReportDetail, ReportList, ReportSummary, Ward } from '../types/reports';
 
 const useMocks = () => process.env.EXPO_PUBLIC_USE_MOCKS === 'true';
 
@@ -70,5 +70,27 @@ export const reportService = {
   async departmentStaff(departmentId: number): Promise<DepartmentStaff[]> {
     if (useMocks()) return [{ id: 3, full_name: 'Ramesh Staff', email: 'staff@example.com', department_id: departmentId, is_active: true }];
     return (await api.get(`/departments/${departmentId}/staff`)).data;
+  },
+  async staffTasks(): Promise<ReportList> {
+    if (useMocks()) return mockReportList();
+    return (await api.get('/staff/tasks')).data;
+  },
+  async staffStatus(reportId: number, status: 'IN_PROGRESS' | 'ON_HOLD' | 'RESOLVED', remark: string): Promise<ReportSummary> {
+    if (useMocks()) return mockReportDetail(reportId);
+    return (await api.patch(`/staff/reports/${reportId}/status`, { status, remark })).data;
+  },
+  async staffProof(reportId: number, uri: string, mimeType: string): Promise<void> {
+    if (useMocks()) return;
+    const form = new FormData();
+    form.append('file', { uri, name: mimeType === 'image/png' ? 'proof.png' : 'proof.jpg', type: mimeType } as unknown as Blob);
+    await api.post(`/staff/reports/${reportId}/proof`, form, { headers: { 'Content-Type': 'multipart/form-data' } });
+  },
+  async notifications(): Promise<NotificationList> {
+    if (useMocks()) return { items: [], unread_count: 0, page: 1, page_size: 20, total: 0 };
+    return (await api.get('/notifications')).data;
+  },
+  async markNotificationRead(notificationId: number) {
+    if (useMocks()) return;
+    await api.patch(`/notifications/${notificationId}`);
   },
 };

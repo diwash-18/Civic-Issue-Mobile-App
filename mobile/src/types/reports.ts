@@ -96,3 +96,20 @@ export interface DepartmentStaff {
   department_id: number | null;
   is_active: boolean;
 }
+
+export interface NotificationItem {
+  id: number;
+  user_id: number;
+  report_id: number | null;
+  message: string;
+  is_read: boolean;
+  created_at: string;
+}
+
+export interface NotificationList {
+  items: NotificationItem[];
+  unread_count: number;
+  page: number;
+  page_size: number;
+  total: number;
+}

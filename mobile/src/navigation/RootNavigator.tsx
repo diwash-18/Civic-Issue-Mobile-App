@@ -16,6 +16,9 @@ import { NewReportScreen } from '../screens/NewReportScreen';
 import { OfficerQueueScreen } from '../screens/OfficerQueueScreen';
 import { OfficerDetailScreen } from '../screens/OfficerDetailScreen';
 import { OfficerMapScreen } from '../screens/OfficerMapScreen';
+import { StaffTasksScreen } from '../screens/StaffTasksScreen';
+import { StaffTaskDetailScreen } from '../screens/StaffTaskDetailScreen';
+import { NotificationsScreen } from '../screens/NotificationsScreen';
 import { colors } from '../theme/theme';
 
 const AuthStack = createNativeStackNavigator();
@@ -23,6 +26,7 @@ const MainTabs = createBottomTabNavigator();
 const CitizenStack = createNativeStackNavigator();
 const ReportsStack = createNativeStackNavigator();
 const OfficerStack = createNativeStackNavigator();
+const StaffStack = createNativeStackNavigator();
 
 function AuthNavigator() {
   const [screen, setScreen] = useState<'login' | 'register'>('login');
@@ -78,6 +82,7 @@ function MainNavigator() {
         <MainTabs.Screen name="Report">
           {() => <NewReportScreen onCreated={(refCode) => undefined} />}
         </MainTabs.Screen>
+        <MainTabs.Screen name="Alerts" component={NotificationsScreen} />
         <MainTabs.Screen name="Profile" component={ProfileScreen} />
       </MainTabs.Navigator>
     );
@@ -106,6 +111,35 @@ function MainNavigator() {
           )}
         </MainTabs.Screen>
         <MainTabs.Screen name="Map" component={OfficerMapScreen} />
+        <MainTabs.Screen name="Alerts" component={NotificationsScreen} />
+        <MainTabs.Screen name="Profile" component={ProfileScreen} />
+      </MainTabs.Navigator>
+    );
+  }
+  if (user?.role === 'STAFF') {
+    return (
+      <MainTabs.Navigator
+        screenOptions={{
+          headerStyle: { backgroundColor: colors.primary },
+          headerTintColor: '#FFFFFF',
+          tabBarActiveTintColor: colors.primary,
+          tabBarInactiveTintColor: colors.muted,
+        }}
+      >
+        <MainTabs.Screen name="Tasks">
+          {() => (
+            <StaffStack.Navigator screenOptions={{ headerShown: false }}>
+              <StaffStack.Screen name="TaskList">
+                {({ navigation }: any) => <StaffTasksScreen onOpenTask={(report) => navigation.navigate('TaskDetail', { reportId: report.id })} />}
+              </StaffStack.Screen>
+              <StaffStack.Screen name="TaskDetail">
+                {({ route, navigation }: any) => <StaffTaskDetailScreen reportId={route.params.reportId} onBack={() => navigation.goBack()} />}
+              </StaffStack.Screen>
+            </StaffStack.Navigator>
+          )}
+        </MainTabs.Screen>
+        <MainTabs.Screen name="History" component={RoleHomeScreen} options={{ title: 'History' }} />
+        <MainTabs.Screen name="Alerts" component={NotificationsScreen} />
         <MainTabs.Screen name="Profile" component={ProfileScreen} />
       </MainTabs.Navigator>
     );
