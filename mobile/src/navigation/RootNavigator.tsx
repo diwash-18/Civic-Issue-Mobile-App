@@ -9,10 +9,16 @@ import { ProfileScreen } from '../screens/ProfileScreen';
 import { RegisterScreen } from '../screens/RegisterScreen';
 import { RoleHomeScreen } from '../screens/RoleHomeScreen';
 import { SplashScreen } from '../screens/SplashScreen';
+import { CitizenHomeScreen } from '../screens/CitizenHomeScreen';
+import { CitizenReportDetailScreen } from '../screens/CitizenReportDetailScreen';
+import { MyReportsScreen } from '../screens/MyReportsScreen';
+import { NewReportScreen } from '../screens/NewReportScreen';
 import { colors } from '../theme/theme';
 
 const AuthStack = createNativeStackNavigator();
 const MainTabs = createBottomTabNavigator();
+const CitizenStack = createNativeStackNavigator();
+const ReportsStack = createNativeStackNavigator();
 
 function AuthNavigator() {
   const [screen, setScreen] = useState<'login' | 'register'>('login');
@@ -33,6 +39,45 @@ function AuthNavigator() {
 
 function MainNavigator() {
   const { user } = useAuth();
+  if (user?.role === 'CITIZEN') {
+    return (
+      <MainTabs.Navigator screenOptions={{
+        headerStyle: { backgroundColor: colors.primary },
+        headerTintColor: '#FFFFFF',
+        tabBarActiveTintColor: colors.primary,
+        tabBarInactiveTintColor: colors.muted,
+      }}>
+        <MainTabs.Screen name="Home">
+          {() => (
+            <CitizenStack.Navigator screenOptions={{ headerShown: false }}>
+              <CitizenStack.Screen name="CitizenHome">
+                {({ navigation }: any) => <CitizenHomeScreen onOpenReport={(report) => navigation.navigate('CitizenDetail', { reportId: report.id })} onCreate={() => navigation.getParent()?.navigate('Report')} />}
+              </CitizenStack.Screen>
+              <CitizenStack.Screen name="CitizenDetail">
+                {({ route, navigation }: any) => <CitizenReportDetailScreen reportId={route.params.reportId} onBack={() => navigation.goBack()} />}
+              </CitizenStack.Screen>
+            </CitizenStack.Navigator>
+          )}
+        </MainTabs.Screen>
+        <MainTabs.Screen name="MyReports">
+          {() => (
+            <ReportsStack.Navigator screenOptions={{ headerShown: false }}>
+              <ReportsStack.Screen name="MyReportsList">
+                {({ navigation }: any) => <MyReportsScreen onOpenReport={(report) => navigation.navigate('MyReportDetail', { reportId: report.id })} onCreate={() => navigation.getParent()?.navigate('Report')} />}
+              </ReportsStack.Screen>
+              <ReportsStack.Screen name="MyReportDetail">
+                {({ route, navigation }: any) => <CitizenReportDetailScreen reportId={route.params.reportId} onBack={() => navigation.goBack()} />}
+              </ReportsStack.Screen>
+            </ReportsStack.Navigator>
+          )}
+        </MainTabs.Screen>
+        <MainTabs.Screen name="Report">
+          {() => <NewReportScreen onCreated={(refCode) => undefined} />}
+        </MainTabs.Screen>
+        <MainTabs.Screen name="Profile" component={ProfileScreen} />
+      </MainTabs.Navigator>
+    );
+  }
   return (
     <MainTabs.Navigator
       screenOptions={{

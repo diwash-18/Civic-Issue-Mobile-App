@@ -1,0 +1,99 @@
+from datetime import datetime
+
+from sqlalchemy import func, select
+from sqlalchemy.orm import Session
+
+from app.models import CivicReport, IssueCategory, ReportAttachment, ReportStatusHistory, ReportSupport, Ward
+from app.repositories.base import BaseRepository
+
+
+class ReportRepository(BaseRepository[CivicReport]):
+    def __init__(self, session: Session):
+        super().__init__(session)
+
+    def get_ward(self, ward_id: int) -> Ward | None:
+        return self._session.get(Ward, ward_id)
+
+    def get_category(self, category_id: int) -> IssueCategory | None:
+        return self._session.get(IssueCategory, category_id)
+
+    def list_wards(self) -> list[Ward]:
+        return list(self._session.scalars(
+            select(Ward).where(Ward.municipality == "Chandragiri Municipality").order_by(Ward.ward_no)
+        ))
+
+    def list_categories(self) -> list[IssueCategory]:
+        return list(self._session.scalars(
+            select(IssueCategory).where(IssueCategory.is_active == True).order_by(IssueCategory.id)
+        ))
+
+    def get_report(self, report_id: int) -> CivicReport | None:
+        return self._session.get(CivicReport, report_id)
+
+    def get_report_by_ref(self, ref_code: str) -> CivicReport | None:
+        return self._session.scalar(select(CivicReport).where(CivicReport.ref_code == ref_code))
+
+    def add(self, report: CivicReport) -> CivicReport:
+        self._session.add(report)
+        self._session.flush()
+        return report
+
+    def list_reports(self, *, citizen_id: int | None, ward_id: int | None, category_id: int | None,
+                     status: str | None, search: str | None, page: int, page_size: int) -> tuple[list[CivicReport], int]:
+        query = select(CivicReport)
+        count_query = select(func.count()).select_from(CivicReport)
+        if citizen_id is not None:
+            query = query.where(CivicReport.citizen_id == citizen_id)
+            count_query = count_query.where(CivicReport.citizen_id == citizen_id)
+        if ward_id is not None:
+            query = query.where(CivicReport.ward_id == ward_id)
+            count_query = count_query.where(CivicReport.ward_id == ward_id)
+        if category_id is not None:
+            query = query.where(CivicReport.category_id == category_id)
+            count_query = count_query.where(CivicReport.category_id == category_id)
+        if status:
+            query = query.where(CivicReport.status == status)
+            count_query = count_query.where(CivicReport.status == status)
+        if search:
+            term = f"%{search.strip()}%"
+            query = query.where(CivicReport.title.ilike(term) | CivicReport.description.ilike(term) | CivicReport.ref_code.ilike(term))
+            count_query = count_query.where(CivicReport.title.ilike(term) | CivicReport.description.ilike(term) | CivicReport.ref_code.ilike(term))
+        total = self._session.scalar(count_query) or 0
+        items = list(self._session.scalars(query.order_by(CivicReport.created_at.desc()).offset((page - 1) * page_size).limit(page_size)))
+        return items, total
+
+    def count_today(self, citizen_id: int, start: datetime) -> int:
+        return self._session.scalar(
+            select(func.count()).select_from(CivicReport).where(
+                CivicReport.citizen_id == citizen_id,
+                CivicReport.created_at >= start,
+            )
+        ) or 0
+
+    def add_history(self, history: ReportStatusHistory) -> None:
+        self._session.add(history)
+
+    def add_attachment(self, attachment: ReportAttachment) -> ReportAttachment:
+        self._session.add(attachment)
+        self._session.flush()
+        return attachment
+
+    def get_support(self, report_id: int, user_id: int) -> ReportSupport | None:
+        return self._session.get(ReportSupport, (report_id, user_id))
+
+    def add_support(self, support: ReportSupport) -> None:
+        self._session.add(support)
+        self._session.flush()
+
+    def remove_support(self, support: ReportSupport) -> None:
+        self._session.delete(support)
+        self._session.flush()
+
+    def count_supports(self, report_id: int) -> int:
+        return self._session.scalar(select(func.count()).select_from(ReportSupport).where(ReportSupport.report_id == report_id)) or 0
+
+    def attachments(self, report_id: int) -> list[ReportAttachment]:
+        return list(self._session.scalars(select(ReportAttachment).where(ReportAttachment.report_id == report_id).order_by(ReportAttachment.created_at.desc())))
+
+    def history(self, report_id: int) -> list[ReportStatusHistory]:
+        return list(self._session.scalars(select(ReportStatusHistory).where(ReportStatusHistory.report_id == report_id).order_by(ReportStatusHistory.changed_at.desc())))

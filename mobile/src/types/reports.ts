@@ -1,0 +1,83 @@
+export type ReportStatus =
+  | 'SUBMITTED' | 'UNDER_REVIEW' | 'NEEDS_INFORMATION' | 'ASSIGNED'
+  | 'IN_PROGRESS' | 'ON_HOLD' | 'RESOLVED' | 'CLOSED' | 'REJECTED' | 'REOPENED';
+
+export type PriorityLevel = 'LOW' | 'MEDIUM' | 'HIGH';
+
+export interface Ward {
+  id: number;
+  municipality: string;
+  ward_no: number;
+  name: string;
+}
+
+export interface Category {
+  id: number;
+  name: string;
+  severity: number;
+  sla_hours: number | null;
+}
+
+export interface ReportSummary {
+  id: number;
+  ref_code: string;
+  citizen_id: number;
+  category_id: number;
+  ward_id: number;
+  title: string;
+  description: string;
+  latitude: string;
+  longitude: string;
+  address: string | null;
+  status: ReportStatus;
+  priority: PriorityLevel | null;
+  suggested_priority: PriorityLevel | null;
+  near_sensitive: boolean;
+  due_at: string | null;
+  created_at: string;
+  updated_at: string;
+  resolved_at: string | null;
+}
+
+export interface ReportHistory {
+  id: number;
+  old_status: string;
+  new_status: string;
+  changed_by: number;
+  remark: string | null;
+  changed_at: string;
+}
+
+export interface ReportAttachment {
+  id: number;
+  file_path: string;
+  mime_type: string;
+  size_bytes: number;
+  kind: 'BEFORE' | 'AFTER';
+  created_at: string;
+}
+
+export interface ReportDetail extends ReportSummary {
+  attachments: ReportAttachment[];
+  history: ReportHistory[];
+  support_count: number;
+  supported_by_me: boolean;
+}
+
+export interface ReportList {
+  items: ReportSummary[];
+  page: number;
+  page_size: number;
+  total: number;
+}
+
+export interface CreateReportInput {
+  category_id: number;
+  ward_id: number;
+  title: string;
+  description: string;
+  latitude: number;
+  longitude: number;
+  address: string | null;
+  near_sensitive: boolean;
+}

@@ -9,6 +9,7 @@ from slowapi.middleware import SlowAPIMiddleware
 from app.core.config import settings
 from app.routers.auth import limiter, router as auth_router
 from app.routers.health import router as health_router
+from app.routers.reports import router as reports_router
 
 
 app = FastAPI(title="Civic Issue API")
@@ -24,6 +25,7 @@ app.add_middleware(
 app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
 app.include_router(health_router)
 app.include_router(auth_router)
+app.include_router(reports_router)
 
 
 @app.exception_handler(HTTPException)

@@ -33,10 +33,10 @@
 
 ## Phase 4: Citizen reporting
 
-- [ ] Build wards/categories and report creation with photos and map location.
-- [ ] Add sensitive-place flag, Home, My Reports, detail timeline and filters.
-- [ ] Add support, information replies, feedback and reopen.
-- [ ] Build backend endpoints and tests together and connect mobile screens.
+- [x] Build wards/categories and report creation with photos and map location.
+- [x] Add sensitive-place flag, Home, My Reports, detail timeline and filters.
+- [x] Add support, information replies, feedback and reopen.
+- [x] Build backend endpoints and tests together and connect mobile screens (9 backend tests passing).
 
 ## Phase 5: Officer
 

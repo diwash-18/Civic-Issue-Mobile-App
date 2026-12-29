@@ -1,0 +1,155 @@
+from typing import Annotated
+
+from fastapi import APIRouter, Depends, File, HTTPException, Query, UploadFile, status
+from sqlalchemy.orm import Session
+
+from app.core.database import get_db
+from app.core.dependencies import get_current_user
+from app.schemas.reports import (
+    CategoryResponse,
+    FeedbackRequest,
+    FeedbackResponse,
+    InformationReplyRequest,
+    ReportAttachmentResponse,
+    ReportCreateRequest,
+    ReportDetailResponse,
+    ReportHistoryResponse,
+    ReportListResponse,
+    ReportResponse,
+    SupportResponse,
+    WardResponse,
+)
+from app.services.report_service import ReportError, ReportService
+
+
+router = APIRouter(tags=["citizen reports"])
+
+
+def raise_report_error(error: ReportError):
+    raise HTTPException(status_code=error.status_code, detail={"code": error.code, "message": error.message})
+
+
+@router.get("/api/v1/wards", response_model=list[WardResponse])
+def wards(db: Annotated[Session, Depends(get_db)], user=Depends(get_current_user)):
+    return [WardResponse.model_validate(row) for row in ReportService(db).list_wards()]
+
+
+@router.get("/api/v1/categories", response_model=list[CategoryResponse])
+def categories(db: Annotated[Session, Depends(get_db)], user=Depends(get_current_user)):
+    return [CategoryResponse.model_validate(row) for row in ReportService(db).list_categories()]
+
+
+@router.post("/api/v1/reports", response_model=ReportResponse, status_code=status.HTTP_201_CREATED)
+def create_report(payload: ReportCreateRequest, db: Annotated[Session, Depends(get_db)], user=Depends(get_current_user)):
+    try:
+        report = ReportService(db).create(user, payload)
+        return ReportResponse.model_validate(report)
+    except ReportError as error:
+        raise_report_error(error)
+
+
+@router.get("/api/v1/reports", response_model=ReportListResponse)
+def list_reports(
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(get_current_user),
+    status_filter: Annotated[str | None, Query(alias="status")] = None,
+    ward: int | None = None,
+    category: int | None = None,
+    search: str | None = None,
+    page: int = 1,
+    page_size: int = 20,
+):
+    page = max(page, 1)
+    page_size = min(max(page_size, 1), 100)
+    citizen_id = user.id if user.role == "CITIZEN" else None
+    items, total = ReportService(db).repo.list_reports(
+        citizen_id=citizen_id,
+        ward_id=ward,
+        category_id=category,
+        status=status_filter,
+        search=search,
+        page=page,
+        page_size=page_size,
+    )
+    return ReportListResponse(
+        items=[ReportResponse.model_validate(row) for row in items],
+        page=page,
+        page_size=page_size,
+        total=total,
+    )
+
+
+@router.get("/api/v1/reports/{report_id}", response_model=ReportDetailResponse)
+def report_detail(report_id: int, db: Annotated[Session, Depends(get_db)], user=Depends(get_current_user)):
+    service = ReportService(db)
+    try:
+        report = service.get_owned_or_visible(report_id, user)
+    except ReportError as error:
+        raise_report_error(error)
+    return ReportDetailResponse(
+        **ReportResponse.model_validate(report).model_dump(),
+        attachments=[ReportAttachmentResponse.model_validate(row) for row in service.repo.attachments(report.id)],
+        history=[ReportHistoryResponse.model_validate(row) for row in service.repo.history(report.id)],
+        support_count=service.repo.count_supports(report.id),
+        supported_by_me=service.repo.get_support(report.id, user.id) is not None,
+    )
+
+
+@router.post("/api/v1/reports/{report_id}/attachments", response_model=ReportAttachmentResponse)
+async def upload_attachment(
+    report_id: int,
+    file: Annotated[UploadFile, File(...)],
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(get_current_user),
+):
+    try:
+        attachment = ReportService(db).upload_photo(report_id, user, file)
+        db.commit()
+        db.refresh(attachment)
+        return ReportAttachmentResponse.model_validate(attachment)
+    except ReportError as error:
+        raise_report_error(error)
+
+
+@router.post("/api/v1/reports/{report_id}/support", response_model=SupportResponse)
+def toggle_support(report_id: int, db: Annotated[Session, Depends(get_db)], user=Depends(get_current_user)):
+    try:
+        supported, count = ReportService(db).toggle_support(report_id, user)
+        return SupportResponse(supported=supported, support_count=count)
+    except ReportError as error:
+        raise_report_error(error)
+
+
+@router.post("/api/v1/reports/{report_id}/reply", response_model=ReportResponse)
+def reply_information(
+    report_id: int,
+    payload: InformationReplyRequest,
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(get_current_user),
+):
+    try:
+        return ReportResponse.model_validate(ReportService(db).reply_to_information(report_id, user, payload.reply))
+    except ReportError as error:
+        raise_report_error(error)
+
+
+@router.post("/api/v1/reports/{report_id}/reopen", response_model=ReportResponse)
+def reopen_report(report_id: int, db: Annotated[Session, Depends(get_db)], user=Depends(get_current_user)):
+    try:
+        return ReportResponse.model_validate(ReportService(db).reopen(report_id, user))
+    except ReportError as error:
+        raise_report_error(error)
+
+
+@router.post("/api/v1/reports/{report_id}/feedback", response_model=FeedbackResponse)
+def submit_feedback(
+    report_id: int,
+    payload: FeedbackRequest,
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(get_current_user),
+):
+    try:
+        feedback = ReportService(db).feedback(report_id, user, payload.rating, payload.comment)
+        return FeedbackResponse.model_validate(feedback)
+    except ReportError as error:
+        raise_report_error(error)
