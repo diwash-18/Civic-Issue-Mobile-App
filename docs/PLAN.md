@@ -26,10 +26,10 @@
 
 ## Phase 3: Mobile foundation and login
 
-- [ ] Create the Expo TypeScript blank app in `mobile/` matching the Expo Go SDK.
-- [ ] Add theme, reusable components, secure token storage, typed API client and token refresh.
-- [ ] Add mock switch, role navigation, Splash, Login, Register and Profile.
-- [ ] Run with the laptop LAN IP and test on the phone.
+- [x] Create the Expo TypeScript blank app in `mobile/` matching Expo Go SDK 58.
+- [x] Add theme, reusable components, secure token storage, typed API client and token refresh.
+- [x] Add mock switch, role navigation, Splash, Login, Register and Profile.
+- [x] Configure the laptop LAN API URL and verify Expo Metro plus Android bundle startup (phone smoke test pending).
 
 ## Phase 4: Citizen reporting
 
