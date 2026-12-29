@@ -1,0 +1,98 @@
+[
+  {
+    "report_ref": "CIV-2026-000001",
+    "matched_ref": "CIV-2026-000002",
+    "similarity": 0.72,
+    "distance_m": 45.0,
+    "decision": "PENDING",
+    "decided_by": null
+  },
+  {
+    "report_ref": "CIV-2026-000026",
+    "matched_ref": "CIV-2026-000027",
+    "similarity": 0.72,
+    "distance_m": 45.0,
+    "decision": "PENDING",
+    "decided_by": null
+  },
+  {
+    "report_ref": "CIV-2026-000051",
+    "matched_ref": "CIV-2026-000052",
+    "similarity": 0.72,
+    "distance_m": 45.0,
+    "decision": "PENDING",
+    "decided_by": null
+  },
+  {
+    "report_ref": "CIV-2026-000076",
+    "matched_ref": "CIV-2026-000077",
+    "similarity": 0.72,
+    "distance_m": 45.0,
+    "decision": "PENDING",
+    "decided_by": null
+  },
+  {
+    "report_ref": "CIV-2026-000101",
+    "matched_ref": "CIV-2026-000102",
+    "similarity": 0.72,
+    "distance_m": 45.0,
+    "decision": "PENDING",
+    "decided_by": null
+  },
+  {
+    "report_ref": "CIV-2026-000126",
+    "matched_ref": "CIV-2026-000127",
+    "similarity": 0.72,
+    "distance_m": 45.0,
+    "decision": "PENDING",
+    "decided_by": null
+  },
+  {
+    "report_ref": "CIV-2026-000151",
+    "matched_ref": "CIV-2026-000152",
+    "similarity": 0.72,
+    "distance_m": 45.0,
+    "decision": "PENDING",
+    "decided_by": null
+  },
+  {
+    "report_ref": "CIV-2026-000176",
+    "matched_ref": "CIV-2026-000177",
+    "similarity": 0.72,
+    "distance_m": 45.0,
+    "decision": "PENDING",
+    "decided_by": null
+  },
+  {
+    "report_ref": "CIV-2026-000201",
+    "matched_ref": "CIV-2026-000202",
+    "similarity": 0.72,
+    "distance_m": 45.0,
+    "decision": "PENDING",
+    "decided_by": null
+  },
+  {
+    "report_ref": "CIV-2026-000226",
+    "matched_ref": "CIV-2026-000227",
+    "similarity": 0.72,
+    "distance_m": 45.0,
+    "decision": "PENDING",
+    "decided_by": null
+  },
+  {
+    "report_ref": "CIV-2026-000251",
+    "matched_ref": "CIV-2026-000252",
+    "similarity": 0.72,
+    "distance_m": 45.0,
+    "decision": "PENDING",
+    "decided_by": null
+  },
+  {
+    "report_ref": "CIV-2026-000276",
+    "matched_ref": "CIV-2026-000277",
+    "similarity": 0.72,
+    "distance_m": 45.0,
+    "decision": "PENDING",
+    "decided_by": null
+  }
+]

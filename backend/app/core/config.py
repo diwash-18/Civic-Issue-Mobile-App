@@ -17,6 +17,8 @@ class Settings(BaseSettings):
     db_name: str = "civic_issue"
     db_user: str = "root"
     db_password: str = Field(default="", repr=False)
+    app_env: str = "development"
+    demo_password: str = Field(default="change-me-for-local-demo", repr=False)
 
     @property
     def database_url(self) -> URL:

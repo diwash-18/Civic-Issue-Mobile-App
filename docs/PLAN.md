@@ -10,12 +10,12 @@
 
 ## Phase 1: Database
 
-- [ ] Create SQLAlchemy models and Alembic migrations for every table in the SRS, including `report_supports`, `refresh_tokens`, `hotspots` and `report_feedback`.
-- [ ] Add indexes and foreign keys.
-- [ ] Keep `database/schema.sql` synchronized with migrations.
-- [ ] Create fixed-seed mock JSON files under `database/mock_data/`.
-- [ ] Create `database/generate_mock_data.py`, safe `database/seed.py`, and `database/README.md`.
-- [ ] Seed about 300 realistic fictional Chandragiri reports and verify row counts.
+- [x] Create SQLAlchemy models and Alembic migrations for every table in the SRS, including `report_supports`, `refresh_tokens`, `hotspots` and `report_feedback`.
+- [x] Add indexes and foreign keys.
+- [x] Keep `database/schema.sql` synchronized with migrations.
+- [x] Create fixed-seed mock JSON files under `database/mock_data/`.
+- [x] Create `database/generate_mock_data.py`, safe `database/seed.py`, and `database/README.md`.
+- [x] Seed about 300 realistic fictional Chandragiri reports and verify row counts (300; 15 wards).
 
 ## Phase 2: Authentication backend
 

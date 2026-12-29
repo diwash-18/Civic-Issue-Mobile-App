@@ -1,0 +1,1922 @@
+[
+  {
+    "ref_code": "CIV-2026-000002",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000003",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000004",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000005",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000006",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000007",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000008",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000010",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000012",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000013",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000014",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000015",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000016",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000017",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000018",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000020",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000022",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000023",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000024",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-31T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000025",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000026",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000027",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000028",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000030",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000032",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000033",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000034",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000035",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000036",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000037",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000038",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000040",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000042",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000043",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000044",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000045",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000046",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000047",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000048",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000050",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000052",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000053",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000054",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000055",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000056",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000057",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000058",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000060",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000062",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000063",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000064",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000065",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000066",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000067",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000068",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000070",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000072",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000073",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000074",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000075",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000076",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000077",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000078",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000080",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000082",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000083",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000084",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000085",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000086",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000087",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000088",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000090",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000092",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000093",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000094",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000095",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000096",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000097",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000098",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000100",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000102",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000103",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000104",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000105",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000106",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000107",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000108",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000110",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000112",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000113",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000114",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000115",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000116",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000117",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000118",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000120",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000122",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000123",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000124",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000125",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000126",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000127",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000128",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000130",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000132",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000133",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000134",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000135",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000136",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000137",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000138",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000140",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000142",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000143",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000144",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000145",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000146",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000147",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000148",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000150",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000152",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000153",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000154",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000155",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000156",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000157",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000158",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000160",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000162",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000163",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000164",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000165",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000166",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000167",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000168",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000170",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000172",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000173",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000174",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000175",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000176",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000177",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000178",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000180",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000182",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000183",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000184",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2025-12-31T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000185",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000186",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000187",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000188",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000190",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000192",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000193",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000194",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000195",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000196",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000197",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000198",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000200",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000202",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000203",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000204",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000205",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000206",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000207",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000208",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000210",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000212",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000213",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000214",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000215",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000216",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000217",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000218",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000220",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-05-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000222",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000223",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000224",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000225",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000226",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000227",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000228",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-06-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000230",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000232",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000233",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000234",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000235",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000236",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000237",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-07-31T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000238",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000240",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000242",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000243",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000244",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-08-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000245",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000246",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000247",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000248",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000250",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000252",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-09-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000253",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000254",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000255",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000256",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000257",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000258",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000260",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-10-31T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000262",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000263",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000264",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000265",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000266",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000267",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-11-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000268",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000270",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000272",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000273",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000274",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-12-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000275",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2025-12-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000276",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000277",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000278",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000280",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000282",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000283",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-01-31T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000284",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000285",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000286",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000287",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000288",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000290",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-02-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000292",
+    "department": "Water",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000293",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000294",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000295",
+    "department": "Roads",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000296",
+    "department": "Sanitation",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000297",
+    "department": "Drainage",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-03-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000298",
+    "department": "Electricity",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000300",
+    "department": "Public Works",
+    "staff_email": "staff@example.com",
+    "assigned_by": "officer@example.com",
+    "note": "Fictional assignment for prototype testing.",
+    "assigned_at": "2026-04-09T12:00:00+00:00"
+  }
+]

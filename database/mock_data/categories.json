@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Pothole / damaged road",
+    "severity": 2,
+    "department": "Roads",
+    "sla_hours": 72,
+    "is_active": true
+  },
+  {
+    "name": "Garbage not collected",
+    "severity": 2,
+    "department": "Sanitation",
+    "sla_hours": 48,
+    "is_active": true
+  },
+  {
+    "name": "Blocked or open drain / manhole",
+    "severity": 3,
+    "department": "Drainage",
+    "sla_hours": 24,
+    "is_active": true
+  },
+  {
+    "name": "Broken streetlight",
+    "severity": 1,
+    "department": "Electricity",
+    "sla_hours": 96,
+    "is_active": true
+  },
+  {
+    "name": "Water leakage",
+    "severity": 2,
+    "department": "Water",
+    "sla_hours": 36,
+    "is_active": true
+  },
+  {
+    "name": "Fallen tree / obstruction",
+    "severity": 3,
+    "department": "Public Works",
+    "sla_hours": 24,
+    "is_active": true
+  },
+  {
+    "name": "Other",
+    "severity": 1,
+    "department": "Public Works",
+    "sla_hours": 120,
+    "is_active": true
+  }
+]

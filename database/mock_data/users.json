@@ -1,0 +1,218 @@
+[
+  {
+    "full_name": "Sujan Admin",
+    "email": "admin@example.com",
+    "phone": "+977-9800000001",
+    "role": "ADMIN",
+    "ward": null,
+    "department": null
+  },
+  {
+    "full_name": "Maya Officer",
+    "email": "officer@example.com",
+    "phone": "+977-9800000002",
+    "role": "OFFICER",
+    "ward": "Thankot",
+    "department": null
+  },
+  {
+    "full_name": "Ramesh Staff",
+    "email": "staff@example.com",
+    "phone": "+977-9800000003",
+    "role": "STAFF",
+    "ward": "Thankot",
+    "department": "Roads"
+  },
+  {
+    "full_name": "Aarav Shrestha",
+    "email": "citizen1@example.com",
+    "phone": "+977-9810000000",
+    "role": "CITIZEN",
+    "ward": "Machhegaun",
+    "department": null
+  },
+  {
+    "full_name": "Sita Gurung",
+    "email": "citizen2@example.com",
+    "phone": "+977-9810000001",
+    "role": "CITIZEN",
+    "ward": "Machhegaun",
+    "department": null
+  },
+  {
+    "full_name": "Rohan Tamang",
+    "email": "citizen3@example.com",
+    "phone": "+977-9810000002",
+    "role": "CITIZEN",
+    "ward": "Purano Naikap",
+    "department": null
+  },
+  {
+    "full_name": "Asmita Bhandari",
+    "email": "citizen4@example.com",
+    "phone": "+977-9810000003",
+    "role": "CITIZEN",
+    "ward": "Balambu",
+    "department": null
+  },
+  {
+    "full_name": "Nabin Thapa",
+    "email": "citizen5@example.com",
+    "phone": "+977-9810000004",
+    "role": "CITIZEN",
+    "ward": "Chandragiri",
+    "department": null
+  },
+  {
+    "full_name": "Pratiksha Magar",
+    "email": "citizen6@example.com",
+    "phone": "+977-9810000005",
+    "role": "CITIZEN",
+    "ward": "Tinthana",
+    "department": null
+  },
+  {
+    "full_name": "Bibek Adhikari",
+    "email": "citizen7@example.com",
+    "phone": "+977-9810000006",
+    "role": "CITIZEN",
+    "ward": "Naikap",
+    "department": null
+  },
+  {
+    "full_name": "Sarita Karki",
+    "email": "citizen8@example.com",
+    "phone": "+977-9810000007",
+    "role": "CITIZEN",
+    "ward": "Machhegaun",
+    "department": null
+  },
+  {
+    "full_name": "Kiran Rai",
+    "email": "citizen9@example.com",
+    "phone": "+977-9810000008",
+    "role": "CITIZEN",
+    "ward": "Kabhresthali",
+    "department": null
+  },
+  {
+    "full_name": "Anita KC",
+    "email": "citizen10@example.com",
+    "phone": "+977-9810000009",
+    "role": "CITIZEN",
+    "ward": "Balambu",
+    "department": null
+  },
+  {
+    "full_name": "Aarav Shrestha",
+    "email": "citizen11@example.com",
+    "phone": "+977-9810000010",
+    "role": "CITIZEN",
+    "ward": "Machhegaun",
+    "department": null
+  },
+  {
+    "full_name": "Sita Gurung",
+    "email": "citizen12@example.com",
+    "phone": "+977-9810000011",
+    "role": "CITIZEN",
+    "ward": "Chandragiri",
+    "department": null
+  },
+  {
+    "full_name": "Rohan Tamang",
+    "email": "citizen13@example.com",
+    "phone": "+977-9810000012",
+    "role": "CITIZEN",
+    "ward": "Machhegaun",
+    "department": null
+  },
+  {
+    "full_name": "Asmita Bhandari",
+    "email": "citizen14@example.com",
+    "phone": "+977-9810000013",
+    "role": "CITIZEN",
+    "ward": "Dahachok",
+    "department": null
+  },
+  {
+    "full_name": "Nabin Thapa",
+    "email": "citizen15@example.com",
+    "phone": "+977-9810000014",
+    "role": "CITIZEN",
+    "ward": "Satungal",
+    "department": null
+  },
+  {
+    "full_name": "Pratiksha Magar",
+    "email": "citizen16@example.com",
+    "phone": "+977-9810000015",
+    "role": "CITIZEN",
+    "ward": "Manamaiju",
+    "department": null
+  },
+  {
+    "full_name": "Bibek Adhikari",
+    "email": "citizen17@example.com",
+    "phone": "+977-9810000016",
+    "role": "CITIZEN",
+    "ward": "Thankot",
+    "department": null
+  },
+  {
+    "full_name": "Sarita Karki",
+    "email": "citizen18@example.com",
+    "phone": "+977-9810000017",
+    "role": "CITIZEN",
+    "ward": "Baad Bhanjyang",
+    "department": null
+  },
+  {
+    "full_name": "Kiran Rai",
+    "email": "citizen19@example.com",
+    "phone": "+977-9810000018",
+    "role": "CITIZEN",
+    "ward": "Kabhresthali",
+    "department": null
+  },
+  {
+    "full_name": "Anita KC",
+    "email": "citizen20@example.com",
+    "phone": "+977-9810000019",
+    "role": "CITIZEN",
+    "ward": "Naikap",
+    "department": null
+  },
+  {
+    "full_name": "Aarav Shrestha",
+    "email": "citizen21@example.com",
+    "phone": "+977-9810000020",
+    "role": "CITIZEN",
+    "ward": "Dahachok",
+    "department": null
+  },
+  {
+    "full_name": "Sita Gurung",
+    "email": "citizen22@example.com",
+    "phone": "+977-9810000021",
+    "role": "CITIZEN",
+    "ward": "Thankot",
+    "department": null
+  },
+  {
+    "full_name": "Rohan Tamang",
+    "email": "citizen23@example.com",
+    "phone": "+977-9810000022",
+    "role": "CITIZEN",
+    "ward": "Machhegaun",
+    "department": null
+  },
+  {
+    "full_name": "Asmita Bhandari",
+    "email": "citizen24@example.com",
+    "phone": "+977-9810000023",
+    "role": "CITIZEN",
+    "ward": "Satungal",
+    "department": null
+  }
+]

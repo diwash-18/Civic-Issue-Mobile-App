@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Roads",
+    "contact": "roads@example.com",
+    "is_active": true
+  },
+  {
+    "name": "Sanitation",
+    "contact": "sanitation@example.com",
+    "is_active": true
+  },
+  {
+    "name": "Drainage",
+    "contact": "drainage@example.com",
+    "is_active": true
+  },
+  {
+    "name": "Electricity",
+    "contact": "electricity@example.com",
+    "is_active": true
+  },
+  {
+    "name": "Water",
+    "contact": "water@example.com",
+    "is_active": true
+  },
+  {
+    "name": "Public Works",
+    "contact": "publicworks@example.com",
+    "is_active": true
+  }
+]

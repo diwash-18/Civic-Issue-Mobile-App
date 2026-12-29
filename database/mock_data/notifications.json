@@ -1,0 +1,1802 @@
+[
+  {
+    "user_email": "citizen1@example.com",
+    "ref_code": "CIV-2026-000001",
+    "message": "Sample update for CIV-2026-000001",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen2@example.com",
+    "ref_code": "CIV-2026-000002",
+    "message": "Sample update for CIV-2026-000002",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen3@example.com",
+    "ref_code": "CIV-2026-000003",
+    "message": "Sample update for CIV-2026-000003",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen4@example.com",
+    "ref_code": "CIV-2026-000004",
+    "message": "Sample update for CIV-2026-000004",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen5@example.com",
+    "ref_code": "CIV-2026-000005",
+    "message": "Sample update for CIV-2026-000005",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen6@example.com",
+    "ref_code": "CIV-2026-000006",
+    "message": "Sample update for CIV-2026-000006",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen7@example.com",
+    "ref_code": "CIV-2026-000007",
+    "message": "Sample update for CIV-2026-000007",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen8@example.com",
+    "ref_code": "CIV-2026-000008",
+    "message": "Sample update for CIV-2026-000008",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen9@example.com",
+    "ref_code": "CIV-2026-000009",
+    "message": "Sample update for CIV-2026-000009",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen10@example.com",
+    "ref_code": "CIV-2026-000010",
+    "message": "Sample update for CIV-2026-000010",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen11@example.com",
+    "ref_code": "CIV-2026-000011",
+    "message": "Sample update for CIV-2026-000011",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen12@example.com",
+    "ref_code": "CIV-2026-000012",
+    "message": "Sample update for CIV-2026-000012",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen13@example.com",
+    "ref_code": "CIV-2026-000013",
+    "message": "Sample update for CIV-2026-000013",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen14@example.com",
+    "ref_code": "CIV-2026-000014",
+    "message": "Sample update for CIV-2026-000014",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen15@example.com",
+    "ref_code": "CIV-2026-000015",
+    "message": "Sample update for CIV-2026-000015",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen16@example.com",
+    "ref_code": "CIV-2026-000016",
+    "message": "Sample update for CIV-2026-000016",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen17@example.com",
+    "ref_code": "CIV-2026-000017",
+    "message": "Sample update for CIV-2026-000017",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen18@example.com",
+    "ref_code": "CIV-2026-000018",
+    "message": "Sample update for CIV-2026-000018",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen19@example.com",
+    "ref_code": "CIV-2026-000019",
+    "message": "Sample update for CIV-2026-000019",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen20@example.com",
+    "ref_code": "CIV-2026-000020",
+    "message": "Sample update for CIV-2026-000020",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen21@example.com",
+    "ref_code": "CIV-2026-000021",
+    "message": "Sample update for CIV-2026-000021",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen22@example.com",
+    "ref_code": "CIV-2026-000022",
+    "message": "Sample update for CIV-2026-000022",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen23@example.com",
+    "ref_code": "CIV-2026-000023",
+    "message": "Sample update for CIV-2026-000023",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen24@example.com",
+    "ref_code": "CIV-2026-000024",
+    "message": "Sample update for CIV-2026-000024",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen1@example.com",
+    "ref_code": "CIV-2026-000025",
+    "message": "Sample update for CIV-2026-000025",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen2@example.com",
+    "ref_code": "CIV-2026-000026",
+    "message": "Sample update for CIV-2026-000026",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen3@example.com",
+    "ref_code": "CIV-2026-000027",
+    "message": "Sample update for CIV-2026-000027",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen4@example.com",
+    "ref_code": "CIV-2026-000028",
+    "message": "Sample update for CIV-2026-000028",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen5@example.com",
+    "ref_code": "CIV-2026-000029",
+    "message": "Sample update for CIV-2026-000029",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen6@example.com",
+    "ref_code": "CIV-2026-000030",
+    "message": "Sample update for CIV-2026-000030",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen7@example.com",
+    "ref_code": "CIV-2026-000031",
+    "message": "Sample update for CIV-2026-000031",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen8@example.com",
+    "ref_code": "CIV-2026-000032",
+    "message": "Sample update for CIV-2026-000032",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen9@example.com",
+    "ref_code": "CIV-2026-000033",
+    "message": "Sample update for CIV-2026-000033",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen10@example.com",
+    "ref_code": "CIV-2026-000034",
+    "message": "Sample update for CIV-2026-000034",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen11@example.com",
+    "ref_code": "CIV-2026-000035",
+    "message": "Sample update for CIV-2026-000035",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen12@example.com",
+    "ref_code": "CIV-2026-000036",
+    "message": "Sample update for CIV-2026-000036",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen13@example.com",
+    "ref_code": "CIV-2026-000037",
+    "message": "Sample update for CIV-2026-000037",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen14@example.com",
+    "ref_code": "CIV-2026-000038",
+    "message": "Sample update for CIV-2026-000038",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen15@example.com",
+    "ref_code": "CIV-2026-000039",
+    "message": "Sample update for CIV-2026-000039",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen16@example.com",
+    "ref_code": "CIV-2026-000040",
+    "message": "Sample update for CIV-2026-000040",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen17@example.com",
+    "ref_code": "CIV-2026-000041",
+    "message": "Sample update for CIV-2026-000041",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen18@example.com",
+    "ref_code": "CIV-2026-000042",
+    "message": "Sample update for CIV-2026-000042",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen19@example.com",
+    "ref_code": "CIV-2026-000043",
+    "message": "Sample update for CIV-2026-000043",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen20@example.com",
+    "ref_code": "CIV-2026-000044",
+    "message": "Sample update for CIV-2026-000044",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen21@example.com",
+    "ref_code": "CIV-2026-000045",
+    "message": "Sample update for CIV-2026-000045",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen22@example.com",
+    "ref_code": "CIV-2026-000046",
+    "message": "Sample update for CIV-2026-000046",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen23@example.com",
+    "ref_code": "CIV-2026-000047",
+    "message": "Sample update for CIV-2026-000047",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen24@example.com",
+    "ref_code": "CIV-2026-000048",
+    "message": "Sample update for CIV-2026-000048",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen1@example.com",
+    "ref_code": "CIV-2026-000049",
+    "message": "Sample update for CIV-2026-000049",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen2@example.com",
+    "ref_code": "CIV-2026-000050",
+    "message": "Sample update for CIV-2026-000050",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen3@example.com",
+    "ref_code": "CIV-2026-000051",
+    "message": "Sample update for CIV-2026-000051",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen4@example.com",
+    "ref_code": "CIV-2026-000052",
+    "message": "Sample update for CIV-2026-000052",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen5@example.com",
+    "ref_code": "CIV-2026-000053",
+    "message": "Sample update for CIV-2026-000053",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen6@example.com",
+    "ref_code": "CIV-2026-000054",
+    "message": "Sample update for CIV-2026-000054",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen7@example.com",
+    "ref_code": "CIV-2026-000055",
+    "message": "Sample update for CIV-2026-000055",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen8@example.com",
+    "ref_code": "CIV-2026-000056",
+    "message": "Sample update for CIV-2026-000056",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen9@example.com",
+    "ref_code": "CIV-2026-000057",
+    "message": "Sample update for CIV-2026-000057",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen10@example.com",
+    "ref_code": "CIV-2026-000058",
+    "message": "Sample update for CIV-2026-000058",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen11@example.com",
+    "ref_code": "CIV-2026-000059",
+    "message": "Sample update for CIV-2026-000059",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen12@example.com",
+    "ref_code": "CIV-2026-000060",
+    "message": "Sample update for CIV-2026-000060",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen13@example.com",
+    "ref_code": "CIV-2026-000061",
+    "message": "Sample update for CIV-2026-000061",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen14@example.com",
+    "ref_code": "CIV-2026-000062",
+    "message": "Sample update for CIV-2026-000062",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen15@example.com",
+    "ref_code": "CIV-2026-000063",
+    "message": "Sample update for CIV-2026-000063",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen16@example.com",
+    "ref_code": "CIV-2026-000064",
+    "message": "Sample update for CIV-2026-000064",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen17@example.com",
+    "ref_code": "CIV-2026-000065",
+    "message": "Sample update for CIV-2026-000065",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen18@example.com",
+    "ref_code": "CIV-2026-000066",
+    "message": "Sample update for CIV-2026-000066",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen19@example.com",
+    "ref_code": "CIV-2026-000067",
+    "message": "Sample update for CIV-2026-000067",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen20@example.com",
+    "ref_code": "CIV-2026-000068",
+    "message": "Sample update for CIV-2026-000068",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen21@example.com",
+    "ref_code": "CIV-2026-000069",
+    "message": "Sample update for CIV-2026-000069",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen22@example.com",
+    "ref_code": "CIV-2026-000070",
+    "message": "Sample update for CIV-2026-000070",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen23@example.com",
+    "ref_code": "CIV-2026-000071",
+    "message": "Sample update for CIV-2026-000071",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen24@example.com",
+    "ref_code": "CIV-2026-000072",
+    "message": "Sample update for CIV-2026-000072",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen1@example.com",
+    "ref_code": "CIV-2026-000073",
+    "message": "Sample update for CIV-2026-000073",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen2@example.com",
+    "ref_code": "CIV-2026-000074",
+    "message": "Sample update for CIV-2026-000074",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen3@example.com",
+    "ref_code": "CIV-2026-000075",
+    "message": "Sample update for CIV-2026-000075",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen4@example.com",
+    "ref_code": "CIV-2026-000076",
+    "message": "Sample update for CIV-2026-000076",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen5@example.com",
+    "ref_code": "CIV-2026-000077",
+    "message": "Sample update for CIV-2026-000077",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen6@example.com",
+    "ref_code": "CIV-2026-000078",
+    "message": "Sample update for CIV-2026-000078",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen7@example.com",
+    "ref_code": "CIV-2026-000079",
+    "message": "Sample update for CIV-2026-000079",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen8@example.com",
+    "ref_code": "CIV-2026-000080",
+    "message": "Sample update for CIV-2026-000080",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen9@example.com",
+    "ref_code": "CIV-2026-000081",
+    "message": "Sample update for CIV-2026-000081",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen10@example.com",
+    "ref_code": "CIV-2026-000082",
+    "message": "Sample update for CIV-2026-000082",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen11@example.com",
+    "ref_code": "CIV-2026-000083",
+    "message": "Sample update for CIV-2026-000083",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen12@example.com",
+    "ref_code": "CIV-2026-000084",
+    "message": "Sample update for CIV-2026-000084",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen13@example.com",
+    "ref_code": "CIV-2026-000085",
+    "message": "Sample update for CIV-2026-000085",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen14@example.com",
+    "ref_code": "CIV-2026-000086",
+    "message": "Sample update for CIV-2026-000086",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen15@example.com",
+    "ref_code": "CIV-2026-000087",
+    "message": "Sample update for CIV-2026-000087",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen16@example.com",
+    "ref_code": "CIV-2026-000088",
+    "message": "Sample update for CIV-2026-000088",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen17@example.com",
+    "ref_code": "CIV-2026-000089",
+    "message": "Sample update for CIV-2026-000089",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen18@example.com",
+    "ref_code": "CIV-2026-000090",
+    "message": "Sample update for CIV-2026-000090",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen19@example.com",
+    "ref_code": "CIV-2026-000091",
+    "message": "Sample update for CIV-2026-000091",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen20@example.com",
+    "ref_code": "CIV-2026-000092",
+    "message": "Sample update for CIV-2026-000092",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen21@example.com",
+    "ref_code": "CIV-2026-000093",
+    "message": "Sample update for CIV-2026-000093",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen22@example.com",
+    "ref_code": "CIV-2026-000094",
+    "message": "Sample update for CIV-2026-000094",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen23@example.com",
+    "ref_code": "CIV-2026-000095",
+    "message": "Sample update for CIV-2026-000095",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen24@example.com",
+    "ref_code": "CIV-2026-000096",
+    "message": "Sample update for CIV-2026-000096",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen1@example.com",
+    "ref_code": "CIV-2026-000097",
+    "message": "Sample update for CIV-2026-000097",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen2@example.com",
+    "ref_code": "CIV-2026-000098",
+    "message": "Sample update for CIV-2026-000098",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen3@example.com",
+    "ref_code": "CIV-2026-000099",
+    "message": "Sample update for CIV-2026-000099",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen4@example.com",
+    "ref_code": "CIV-2026-000100",
+    "message": "Sample update for CIV-2026-000100",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen5@example.com",
+    "ref_code": "CIV-2026-000101",
+    "message": "Sample update for CIV-2026-000101",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen6@example.com",
+    "ref_code": "CIV-2026-000102",
+    "message": "Sample update for CIV-2026-000102",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen7@example.com",
+    "ref_code": "CIV-2026-000103",
+    "message": "Sample update for CIV-2026-000103",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen8@example.com",
+    "ref_code": "CIV-2026-000104",
+    "message": "Sample update for CIV-2026-000104",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen9@example.com",
+    "ref_code": "CIV-2026-000105",
+    "message": "Sample update for CIV-2026-000105",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen10@example.com",
+    "ref_code": "CIV-2026-000106",
+    "message": "Sample update for CIV-2026-000106",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen11@example.com",
+    "ref_code": "CIV-2026-000107",
+    "message": "Sample update for CIV-2026-000107",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen12@example.com",
+    "ref_code": "CIV-2026-000108",
+    "message": "Sample update for CIV-2026-000108",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen13@example.com",
+    "ref_code": "CIV-2026-000109",
+    "message": "Sample update for CIV-2026-000109",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen14@example.com",
+    "ref_code": "CIV-2026-000110",
+    "message": "Sample update for CIV-2026-000110",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen15@example.com",
+    "ref_code": "CIV-2026-000111",
+    "message": "Sample update for CIV-2026-000111",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen16@example.com",
+    "ref_code": "CIV-2026-000112",
+    "message": "Sample update for CIV-2026-000112",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen17@example.com",
+    "ref_code": "CIV-2026-000113",
+    "message": "Sample update for CIV-2026-000113",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen18@example.com",
+    "ref_code": "CIV-2026-000114",
+    "message": "Sample update for CIV-2026-000114",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen19@example.com",
+    "ref_code": "CIV-2026-000115",
+    "message": "Sample update for CIV-2026-000115",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen20@example.com",
+    "ref_code": "CIV-2026-000116",
+    "message": "Sample update for CIV-2026-000116",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen21@example.com",
+    "ref_code": "CIV-2026-000117",
+    "message": "Sample update for CIV-2026-000117",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen22@example.com",
+    "ref_code": "CIV-2026-000118",
+    "message": "Sample update for CIV-2026-000118",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen23@example.com",
+    "ref_code": "CIV-2026-000119",
+    "message": "Sample update for CIV-2026-000119",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen24@example.com",
+    "ref_code": "CIV-2026-000120",
+    "message": "Sample update for CIV-2026-000120",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen1@example.com",
+    "ref_code": "CIV-2026-000121",
+    "message": "Sample update for CIV-2026-000121",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen2@example.com",
+    "ref_code": "CIV-2026-000122",
+    "message": "Sample update for CIV-2026-000122",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen3@example.com",
+    "ref_code": "CIV-2026-000123",
+    "message": "Sample update for CIV-2026-000123",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen4@example.com",
+    "ref_code": "CIV-2026-000124",
+    "message": "Sample update for CIV-2026-000124",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen5@example.com",
+    "ref_code": "CIV-2026-000125",
+    "message": "Sample update for CIV-2026-000125",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen6@example.com",
+    "ref_code": "CIV-2026-000126",
+    "message": "Sample update for CIV-2026-000126",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen7@example.com",
+    "ref_code": "CIV-2026-000127",
+    "message": "Sample update for CIV-2026-000127",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen8@example.com",
+    "ref_code": "CIV-2026-000128",
+    "message": "Sample update for CIV-2026-000128",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen9@example.com",
+    "ref_code": "CIV-2026-000129",
+    "message": "Sample update for CIV-2026-000129",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen10@example.com",
+    "ref_code": "CIV-2026-000130",
+    "message": "Sample update for CIV-2026-000130",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen11@example.com",
+    "ref_code": "CIV-2026-000131",
+    "message": "Sample update for CIV-2026-000131",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen12@example.com",
+    "ref_code": "CIV-2026-000132",
+    "message": "Sample update for CIV-2026-000132",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen13@example.com",
+    "ref_code": "CIV-2026-000133",
+    "message": "Sample update for CIV-2026-000133",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen14@example.com",
+    "ref_code": "CIV-2026-000134",
+    "message": "Sample update for CIV-2026-000134",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen15@example.com",
+    "ref_code": "CIV-2026-000135",
+    "message": "Sample update for CIV-2026-000135",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen16@example.com",
+    "ref_code": "CIV-2026-000136",
+    "message": "Sample update for CIV-2026-000136",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen17@example.com",
+    "ref_code": "CIV-2026-000137",
+    "message": "Sample update for CIV-2026-000137",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen18@example.com",
+    "ref_code": "CIV-2026-000138",
+    "message": "Sample update for CIV-2026-000138",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen19@example.com",
+    "ref_code": "CIV-2026-000139",
+    "message": "Sample update for CIV-2026-000139",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen20@example.com",
+    "ref_code": "CIV-2026-000140",
+    "message": "Sample update for CIV-2026-000140",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen21@example.com",
+    "ref_code": "CIV-2026-000141",
+    "message": "Sample update for CIV-2026-000141",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen22@example.com",
+    "ref_code": "CIV-2026-000142",
+    "message": "Sample update for CIV-2026-000142",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen23@example.com",
+    "ref_code": "CIV-2026-000143",
+    "message": "Sample update for CIV-2026-000143",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen24@example.com",
+    "ref_code": "CIV-2026-000144",
+    "message": "Sample update for CIV-2026-000144",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen1@example.com",
+    "ref_code": "CIV-2026-000145",
+    "message": "Sample update for CIV-2026-000145",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen2@example.com",
+    "ref_code": "CIV-2026-000146",
+    "message": "Sample update for CIV-2026-000146",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen3@example.com",
+    "ref_code": "CIV-2026-000147",
+    "message": "Sample update for CIV-2026-000147",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen4@example.com",
+    "ref_code": "CIV-2026-000148",
+    "message": "Sample update for CIV-2026-000148",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen5@example.com",
+    "ref_code": "CIV-2026-000149",
+    "message": "Sample update for CIV-2026-000149",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen6@example.com",
+    "ref_code": "CIV-2026-000150",
+    "message": "Sample update for CIV-2026-000150",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen7@example.com",
+    "ref_code": "CIV-2026-000151",
+    "message": "Sample update for CIV-2026-000151",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen8@example.com",
+    "ref_code": "CIV-2026-000152",
+    "message": "Sample update for CIV-2026-000152",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen9@example.com",
+    "ref_code": "CIV-2026-000153",
+    "message": "Sample update for CIV-2026-000153",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen10@example.com",
+    "ref_code": "CIV-2026-000154",
+    "message": "Sample update for CIV-2026-000154",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen11@example.com",
+    "ref_code": "CIV-2026-000155",
+    "message": "Sample update for CIV-2026-000155",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen12@example.com",
+    "ref_code": "CIV-2026-000156",
+    "message": "Sample update for CIV-2026-000156",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen13@example.com",
+    "ref_code": "CIV-2026-000157",
+    "message": "Sample update for CIV-2026-000157",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen14@example.com",
+    "ref_code": "CIV-2026-000158",
+    "message": "Sample update for CIV-2026-000158",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen15@example.com",
+    "ref_code": "CIV-2026-000159",
+    "message": "Sample update for CIV-2026-000159",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen16@example.com",
+    "ref_code": "CIV-2026-000160",
+    "message": "Sample update for CIV-2026-000160",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen17@example.com",
+    "ref_code": "CIV-2026-000161",
+    "message": "Sample update for CIV-2026-000161",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen18@example.com",
+    "ref_code": "CIV-2026-000162",
+    "message": "Sample update for CIV-2026-000162",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen19@example.com",
+    "ref_code": "CIV-2026-000163",
+    "message": "Sample update for CIV-2026-000163",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen20@example.com",
+    "ref_code": "CIV-2026-000164",
+    "message": "Sample update for CIV-2026-000164",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen21@example.com",
+    "ref_code": "CIV-2026-000165",
+    "message": "Sample update for CIV-2026-000165",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen22@example.com",
+    "ref_code": "CIV-2026-000166",
+    "message": "Sample update for CIV-2026-000166",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen23@example.com",
+    "ref_code": "CIV-2026-000167",
+    "message": "Sample update for CIV-2026-000167",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen24@example.com",
+    "ref_code": "CIV-2026-000168",
+    "message": "Sample update for CIV-2026-000168",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen1@example.com",
+    "ref_code": "CIV-2026-000169",
+    "message": "Sample update for CIV-2026-000169",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen2@example.com",
+    "ref_code": "CIV-2026-000170",
+    "message": "Sample update for CIV-2026-000170",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen3@example.com",
+    "ref_code": "CIV-2026-000171",
+    "message": "Sample update for CIV-2026-000171",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen4@example.com",
+    "ref_code": "CIV-2026-000172",
+    "message": "Sample update for CIV-2026-000172",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen5@example.com",
+    "ref_code": "CIV-2026-000173",
+    "message": "Sample update for CIV-2026-000173",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen6@example.com",
+    "ref_code": "CIV-2026-000174",
+    "message": "Sample update for CIV-2026-000174",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen7@example.com",
+    "ref_code": "CIV-2026-000175",
+    "message": "Sample update for CIV-2026-000175",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen8@example.com",
+    "ref_code": "CIV-2026-000176",
+    "message": "Sample update for CIV-2026-000176",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen9@example.com",
+    "ref_code": "CIV-2026-000177",
+    "message": "Sample update for CIV-2026-000177",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen10@example.com",
+    "ref_code": "CIV-2026-000178",
+    "message": "Sample update for CIV-2026-000178",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen11@example.com",
+    "ref_code": "CIV-2026-000179",
+    "message": "Sample update for CIV-2026-000179",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen12@example.com",
+    "ref_code": "CIV-2026-000180",
+    "message": "Sample update for CIV-2026-000180",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen13@example.com",
+    "ref_code": "CIV-2026-000181",
+    "message": "Sample update for CIV-2026-000181",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen14@example.com",
+    "ref_code": "CIV-2026-000182",
+    "message": "Sample update for CIV-2026-000182",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen15@example.com",
+    "ref_code": "CIV-2026-000183",
+    "message": "Sample update for CIV-2026-000183",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen16@example.com",
+    "ref_code": "CIV-2026-000184",
+    "message": "Sample update for CIV-2026-000184",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen17@example.com",
+    "ref_code": "CIV-2026-000185",
+    "message": "Sample update for CIV-2026-000185",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen18@example.com",
+    "ref_code": "CIV-2026-000186",
+    "message": "Sample update for CIV-2026-000186",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen19@example.com",
+    "ref_code": "CIV-2026-000187",
+    "message": "Sample update for CIV-2026-000187",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen20@example.com",
+    "ref_code": "CIV-2026-000188",
+    "message": "Sample update for CIV-2026-000188",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen21@example.com",
+    "ref_code": "CIV-2026-000189",
+    "message": "Sample update for CIV-2026-000189",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen22@example.com",
+    "ref_code": "CIV-2026-000190",
+    "message": "Sample update for CIV-2026-000190",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen23@example.com",
+    "ref_code": "CIV-2026-000191",
+    "message": "Sample update for CIV-2026-000191",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen24@example.com",
+    "ref_code": "CIV-2026-000192",
+    "message": "Sample update for CIV-2026-000192",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen1@example.com",
+    "ref_code": "CIV-2026-000193",
+    "message": "Sample update for CIV-2026-000193",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen2@example.com",
+    "ref_code": "CIV-2026-000194",
+    "message": "Sample update for CIV-2026-000194",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen3@example.com",
+    "ref_code": "CIV-2026-000195",
+    "message": "Sample update for CIV-2026-000195",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen4@example.com",
+    "ref_code": "CIV-2026-000196",
+    "message": "Sample update for CIV-2026-000196",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen5@example.com",
+    "ref_code": "CIV-2026-000197",
+    "message": "Sample update for CIV-2026-000197",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen6@example.com",
+    "ref_code": "CIV-2026-000198",
+    "message": "Sample update for CIV-2026-000198",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen7@example.com",
+    "ref_code": "CIV-2026-000199",
+    "message": "Sample update for CIV-2026-000199",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen8@example.com",
+    "ref_code": "CIV-2026-000200",
+    "message": "Sample update for CIV-2026-000200",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen9@example.com",
+    "ref_code": "CIV-2026-000201",
+    "message": "Sample update for CIV-2026-000201",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen10@example.com",
+    "ref_code": "CIV-2026-000202",
+    "message": "Sample update for CIV-2026-000202",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen11@example.com",
+    "ref_code": "CIV-2026-000203",
+    "message": "Sample update for CIV-2026-000203",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen12@example.com",
+    "ref_code": "CIV-2026-000204",
+    "message": "Sample update for CIV-2026-000204",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen13@example.com",
+    "ref_code": "CIV-2026-000205",
+    "message": "Sample update for CIV-2026-000205",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen14@example.com",
+    "ref_code": "CIV-2026-000206",
+    "message": "Sample update for CIV-2026-000206",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen15@example.com",
+    "ref_code": "CIV-2026-000207",
+    "message": "Sample update for CIV-2026-000207",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen16@example.com",
+    "ref_code": "CIV-2026-000208",
+    "message": "Sample update for CIV-2026-000208",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen17@example.com",
+    "ref_code": "CIV-2026-000209",
+    "message": "Sample update for CIV-2026-000209",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen18@example.com",
+    "ref_code": "CIV-2026-000210",
+    "message": "Sample update for CIV-2026-000210",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen19@example.com",
+    "ref_code": "CIV-2026-000211",
+    "message": "Sample update for CIV-2026-000211",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen20@example.com",
+    "ref_code": "CIV-2026-000212",
+    "message": "Sample update for CIV-2026-000212",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen21@example.com",
+    "ref_code": "CIV-2026-000213",
+    "message": "Sample update for CIV-2026-000213",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen22@example.com",
+    "ref_code": "CIV-2026-000214",
+    "message": "Sample update for CIV-2026-000214",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen23@example.com",
+    "ref_code": "CIV-2026-000215",
+    "message": "Sample update for CIV-2026-000215",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen24@example.com",
+    "ref_code": "CIV-2026-000216",
+    "message": "Sample update for CIV-2026-000216",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen1@example.com",
+    "ref_code": "CIV-2026-000217",
+    "message": "Sample update for CIV-2026-000217",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen2@example.com",
+    "ref_code": "CIV-2026-000218",
+    "message": "Sample update for CIV-2026-000218",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen3@example.com",
+    "ref_code": "CIV-2026-000219",
+    "message": "Sample update for CIV-2026-000219",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen4@example.com",
+    "ref_code": "CIV-2026-000220",
+    "message": "Sample update for CIV-2026-000220",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen5@example.com",
+    "ref_code": "CIV-2026-000221",
+    "message": "Sample update for CIV-2026-000221",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen6@example.com",
+    "ref_code": "CIV-2026-000222",
+    "message": "Sample update for CIV-2026-000222",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen7@example.com",
+    "ref_code": "CIV-2026-000223",
+    "message": "Sample update for CIV-2026-000223",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen8@example.com",
+    "ref_code": "CIV-2026-000224",
+    "message": "Sample update for CIV-2026-000224",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen9@example.com",
+    "ref_code": "CIV-2026-000225",
+    "message": "Sample update for CIV-2026-000225",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen10@example.com",
+    "ref_code": "CIV-2026-000226",
+    "message": "Sample update for CIV-2026-000226",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen11@example.com",
+    "ref_code": "CIV-2026-000227",
+    "message": "Sample update for CIV-2026-000227",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen12@example.com",
+    "ref_code": "CIV-2026-000228",
+    "message": "Sample update for CIV-2026-000228",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen13@example.com",
+    "ref_code": "CIV-2026-000229",
+    "message": "Sample update for CIV-2026-000229",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen14@example.com",
+    "ref_code": "CIV-2026-000230",
+    "message": "Sample update for CIV-2026-000230",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen15@example.com",
+    "ref_code": "CIV-2026-000231",
+    "message": "Sample update for CIV-2026-000231",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen16@example.com",
+    "ref_code": "CIV-2026-000232",
+    "message": "Sample update for CIV-2026-000232",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen17@example.com",
+    "ref_code": "CIV-2026-000233",
+    "message": "Sample update for CIV-2026-000233",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen18@example.com",
+    "ref_code": "CIV-2026-000234",
+    "message": "Sample update for CIV-2026-000234",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen19@example.com",
+    "ref_code": "CIV-2026-000235",
+    "message": "Sample update for CIV-2026-000235",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen20@example.com",
+    "ref_code": "CIV-2026-000236",
+    "message": "Sample update for CIV-2026-000236",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen21@example.com",
+    "ref_code": "CIV-2026-000237",
+    "message": "Sample update for CIV-2026-000237",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen22@example.com",
+    "ref_code": "CIV-2026-000238",
+    "message": "Sample update for CIV-2026-000238",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen23@example.com",
+    "ref_code": "CIV-2026-000239",
+    "message": "Sample update for CIV-2026-000239",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen24@example.com",
+    "ref_code": "CIV-2026-000240",
+    "message": "Sample update for CIV-2026-000240",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen1@example.com",
+    "ref_code": "CIV-2026-000241",
+    "message": "Sample update for CIV-2026-000241",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen2@example.com",
+    "ref_code": "CIV-2026-000242",
+    "message": "Sample update for CIV-2026-000242",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen3@example.com",
+    "ref_code": "CIV-2026-000243",
+    "message": "Sample update for CIV-2026-000243",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen4@example.com",
+    "ref_code": "CIV-2026-000244",
+    "message": "Sample update for CIV-2026-000244",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen5@example.com",
+    "ref_code": "CIV-2026-000245",
+    "message": "Sample update for CIV-2026-000245",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen6@example.com",
+    "ref_code": "CIV-2026-000246",
+    "message": "Sample update for CIV-2026-000246",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen7@example.com",
+    "ref_code": "CIV-2026-000247",
+    "message": "Sample update for CIV-2026-000247",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen8@example.com",
+    "ref_code": "CIV-2026-000248",
+    "message": "Sample update for CIV-2026-000248",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen9@example.com",
+    "ref_code": "CIV-2026-000249",
+    "message": "Sample update for CIV-2026-000249",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen10@example.com",
+    "ref_code": "CIV-2026-000250",
+    "message": "Sample update for CIV-2026-000250",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen11@example.com",
+    "ref_code": "CIV-2026-000251",
+    "message": "Sample update for CIV-2026-000251",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen12@example.com",
+    "ref_code": "CIV-2026-000252",
+    "message": "Sample update for CIV-2026-000252",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen13@example.com",
+    "ref_code": "CIV-2026-000253",
+    "message": "Sample update for CIV-2026-000253",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen14@example.com",
+    "ref_code": "CIV-2026-000254",
+    "message": "Sample update for CIV-2026-000254",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen15@example.com",
+    "ref_code": "CIV-2026-000255",
+    "message": "Sample update for CIV-2026-000255",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen16@example.com",
+    "ref_code": "CIV-2026-000256",
+    "message": "Sample update for CIV-2026-000256",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen17@example.com",
+    "ref_code": "CIV-2026-000257",
+    "message": "Sample update for CIV-2026-000257",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen18@example.com",
+    "ref_code": "CIV-2026-000258",
+    "message": "Sample update for CIV-2026-000258",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen19@example.com",
+    "ref_code": "CIV-2026-000259",
+    "message": "Sample update for CIV-2026-000259",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen20@example.com",
+    "ref_code": "CIV-2026-000260",
+    "message": "Sample update for CIV-2026-000260",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen21@example.com",
+    "ref_code": "CIV-2026-000261",
+    "message": "Sample update for CIV-2026-000261",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen22@example.com",
+    "ref_code": "CIV-2026-000262",
+    "message": "Sample update for CIV-2026-000262",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen23@example.com",
+    "ref_code": "CIV-2026-000263",
+    "message": "Sample update for CIV-2026-000263",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen24@example.com",
+    "ref_code": "CIV-2026-000264",
+    "message": "Sample update for CIV-2026-000264",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen1@example.com",
+    "ref_code": "CIV-2026-000265",
+    "message": "Sample update for CIV-2026-000265",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen2@example.com",
+    "ref_code": "CIV-2026-000266",
+    "message": "Sample update for CIV-2026-000266",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen3@example.com",
+    "ref_code": "CIV-2026-000267",
+    "message": "Sample update for CIV-2026-000267",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen4@example.com",
+    "ref_code": "CIV-2026-000268",
+    "message": "Sample update for CIV-2026-000268",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen5@example.com",
+    "ref_code": "CIV-2026-000269",
+    "message": "Sample update for CIV-2026-000269",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen6@example.com",
+    "ref_code": "CIV-2026-000270",
+    "message": "Sample update for CIV-2026-000270",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen7@example.com",
+    "ref_code": "CIV-2026-000271",
+    "message": "Sample update for CIV-2026-000271",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen8@example.com",
+    "ref_code": "CIV-2026-000272",
+    "message": "Sample update for CIV-2026-000272",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen9@example.com",
+    "ref_code": "CIV-2026-000273",
+    "message": "Sample update for CIV-2026-000273",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen10@example.com",
+    "ref_code": "CIV-2026-000274",
+    "message": "Sample update for CIV-2026-000274",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen11@example.com",
+    "ref_code": "CIV-2026-000275",
+    "message": "Sample update for CIV-2026-000275",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen12@example.com",
+    "ref_code": "CIV-2026-000276",
+    "message": "Sample update for CIV-2026-000276",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen13@example.com",
+    "ref_code": "CIV-2026-000277",
+    "message": "Sample update for CIV-2026-000277",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen14@example.com",
+    "ref_code": "CIV-2026-000278",
+    "message": "Sample update for CIV-2026-000278",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen15@example.com",
+    "ref_code": "CIV-2026-000279",
+    "message": "Sample update for CIV-2026-000279",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen16@example.com",
+    "ref_code": "CIV-2026-000280",
+    "message": "Sample update for CIV-2026-000280",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen17@example.com",
+    "ref_code": "CIV-2026-000281",
+    "message": "Sample update for CIV-2026-000281",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen18@example.com",
+    "ref_code": "CIV-2026-000282",
+    "message": "Sample update for CIV-2026-000282",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen19@example.com",
+    "ref_code": "CIV-2026-000283",
+    "message": "Sample update for CIV-2026-000283",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen20@example.com",
+    "ref_code": "CIV-2026-000284",
+    "message": "Sample update for CIV-2026-000284",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen21@example.com",
+    "ref_code": "CIV-2026-000285",
+    "message": "Sample update for CIV-2026-000285",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen22@example.com",
+    "ref_code": "CIV-2026-000286",
+    "message": "Sample update for CIV-2026-000286",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen23@example.com",
+    "ref_code": "CIV-2026-000287",
+    "message": "Sample update for CIV-2026-000287",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen24@example.com",
+    "ref_code": "CIV-2026-000288",
+    "message": "Sample update for CIV-2026-000288",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen1@example.com",
+    "ref_code": "CIV-2026-000289",
+    "message": "Sample update for CIV-2026-000289",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen2@example.com",
+    "ref_code": "CIV-2026-000290",
+    "message": "Sample update for CIV-2026-000290",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen3@example.com",
+    "ref_code": "CIV-2026-000291",
+    "message": "Sample update for CIV-2026-000291",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen4@example.com",
+    "ref_code": "CIV-2026-000292",
+    "message": "Sample update for CIV-2026-000292",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen5@example.com",
+    "ref_code": "CIV-2026-000293",
+    "message": "Sample update for CIV-2026-000293",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen6@example.com",
+    "ref_code": "CIV-2026-000294",
+    "message": "Sample update for CIV-2026-000294",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen7@example.com",
+    "ref_code": "CIV-2026-000295",
+    "message": "Sample update for CIV-2026-000295",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen8@example.com",
+    "ref_code": "CIV-2026-000296",
+    "message": "Sample update for CIV-2026-000296",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen9@example.com",
+    "ref_code": "CIV-2026-000297",
+    "message": "Sample update for CIV-2026-000297",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen10@example.com",
+    "ref_code": "CIV-2026-000298",
+    "message": "Sample update for CIV-2026-000298",
+    "is_read": true
+  },
+  {
+    "user_email": "citizen11@example.com",
+    "ref_code": "CIV-2026-000299",
+    "message": "Sample update for CIV-2026-000299",
+    "is_read": false
+  },
+  {
+    "user_email": "citizen12@example.com",
+    "ref_code": "CIV-2026-000300",
+    "message": "Sample update for CIV-2026-000300",
+    "is_read": false
+  }
+]

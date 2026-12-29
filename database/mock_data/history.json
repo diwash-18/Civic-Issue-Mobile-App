@@ -1,0 +1,2402 @@
+[
+  {
+    "ref_code": "CIV-2026-000001",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2025-12-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000002",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000003",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000004",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000005",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000006",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000007",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000008",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000009",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000010",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000011",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000012",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000013",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000014",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000015",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000016",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000017",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000018",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000019",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000020",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000021",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000022",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000023",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000024",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-31T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000025",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000026",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000027",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000028",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000029",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000030",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000031",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000032",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000033",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000034",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000035",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000036",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000037",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000038",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000039",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000040",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000041",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000042",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000043",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000044",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000045",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000046",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000047",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000048",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000049",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000050",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000051",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000052",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000053",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000054",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000055",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000056",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000057",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000058",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000059",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000060",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000061",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000062",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000063",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000064",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000065",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000066",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000067",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000068",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000069",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000070",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000071",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000072",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000073",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000074",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000075",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000076",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000077",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000078",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000079",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000080",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000081",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000082",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000083",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000084",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000085",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000086",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000087",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000088",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000089",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000090",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000091",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000092",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000093",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000094",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000095",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000096",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000097",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000098",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000099",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000100",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000101",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000102",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000103",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000104",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000105",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000106",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000107",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000108",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000109",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000110",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000111",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000112",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000113",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000114",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000115",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000116",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000117",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000118",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000119",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000120",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000121",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000122",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000123",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000124",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000125",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000126",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000127",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000128",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000129",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000130",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000131",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000132",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000133",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000134",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000135",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000136",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000137",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000138",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000139",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000140",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000141",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000142",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000143",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000144",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000145",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000146",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000147",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000148",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000149",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000150",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000151",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000152",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000153",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000154",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000155",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000156",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000157",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000158",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000159",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000160",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000161",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000162",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000163",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000164",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000165",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000166",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000167",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000168",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000169",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000170",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000171",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000172",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000173",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000174",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000175",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000176",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000177",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000178",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000179",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000180",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000181",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000182",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000183",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000184",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2025-12-31T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000185",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000186",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000187",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000188",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000189",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000190",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000191",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000192",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000193",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000194",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000195",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000196",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000197",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000198",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000199",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000200",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000201",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000202",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000203",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000204",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000205",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000206",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000207",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000208",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000209",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000210",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000211",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000212",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000213",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000214",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000215",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000216",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000217",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000218",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000219",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000220",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000221",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-05-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000222",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000223",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000224",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000225",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000226",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000227",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000228",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000229",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-06-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000230",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000231",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000232",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000233",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000234",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000235",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000236",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000237",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-07-31T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000238",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000239",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000240",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000241",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000242",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000243",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000244",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-08-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000245",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000246",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000247",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-09T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000248",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-13T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000249",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-17T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000250",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-21T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000251",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-25T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000252",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-09-29T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000253",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000254",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000255",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000256",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000257",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000258",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000259",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000260",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-10-31T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000261",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000262",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000263",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000264",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000265",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000266",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000267",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-11-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000268",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-02T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000269",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-06T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000270",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-10T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000271",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-14T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000272",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-18T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000273",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-22T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000274",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-12-26T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000275",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2025-12-30T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000276",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-03T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000277",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-07T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000278",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-11T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000279",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-15T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000280",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-19T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000281",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-23T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000282",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-27T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000283",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-01-31T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000284",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000285",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000286",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000287",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000288",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000289",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000290",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-02-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000291",
+    "old_status": "SUBMITTED",
+    "new_status": "SUBMITTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-04T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000292",
+    "old_status": "SUBMITTED",
+    "new_status": "UNDER_REVIEW",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-08T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000293",
+    "old_status": "SUBMITTED",
+    "new_status": "NEEDS_INFORMATION",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-12T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000294",
+    "old_status": "SUBMITTED",
+    "new_status": "ASSIGNED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-16T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000295",
+    "old_status": "SUBMITTED",
+    "new_status": "IN_PROGRESS",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-20T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000296",
+    "old_status": "SUBMITTED",
+    "new_status": "ON_HOLD",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-24T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000297",
+    "old_status": "SUBMITTED",
+    "new_status": "RESOLVED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-03-28T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000298",
+    "old_status": "SUBMITTED",
+    "new_status": "CLOSED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-01T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000299",
+    "old_status": "SUBMITTED",
+    "new_status": "REJECTED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-05T12:00:00+00:00"
+  },
+  {
+    "ref_code": "CIV-2026-000300",
+    "old_status": "SUBMITTED",
+    "new_status": "REOPENED",
+    "changed_by": "officer@example.com",
+    "remark": "Fictional status update from the sample seed.",
+    "changed_at": "2026-04-09T12:00:00+00:00"
+  }
+]

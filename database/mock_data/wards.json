@@ -1,0 +1,122 @@
+[
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 1,
+    "name": "Thankot",
+    "latitude": 27.691,
+    "longitude": 85.222,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 2,
+    "name": "Satungal",
+    "latitude": 27.6845,
+    "longitude": 85.2385,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 3,
+    "name": "Naikap",
+    "latitude": 27.699,
+    "longitude": 85.251,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 4,
+    "name": "Balambu",
+    "latitude": 27.7035,
+    "longitude": 85.2115,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 5,
+    "name": "Matatirtha",
+    "latitude": 27.6725,
+    "longitude": 85.2575,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 6,
+    "name": "Tinthana",
+    "latitude": 27.6795,
+    "longitude": 85.269,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 7,
+    "name": "Chhatreban",
+    "latitude": 27.6905,
+    "longitude": 85.278,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 8,
+    "name": "Kabhresthali",
+    "latitude": 27.7065,
+    "longitude": 85.2455,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 9,
+    "name": "Baad Bhanjyang",
+    "latitude": 27.6635,
+    "longitude": 85.23,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 10,
+    "name": "Dahachok",
+    "latitude": 27.658,
+    "longitude": 85.2485,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 11,
+    "name": "Machhegaun",
+    "latitude": 27.6525,
+    "longitude": 85.22,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 12,
+    "name": "Manamaiju",
+    "latitude": 27.72,
+    "longitude": 85.265,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 13,
+    "name": "Purano Naikap",
+    "latitude": 27.7,
+    "longitude": 85.263,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 14,
+    "name": "Kholsatty",
+    "latitude": 27.683,
+    "longitude": 85.28,
+    "sample": true
+  },
+  {
+    "municipality": "Chandragiri Municipality",
+    "ward_no": 15,
+    "name": "Chandragiri",
+    "latitude": 27.711,
+    "longitude": 85.2235,
+    "sample": true
+  }
+]
