@@ -1,7 +1,7 @@
 # Copilot Project Instructions
 
 ## Stack
-- Mobile: React Native with Expo and TypeScript (or JavaScript), React Navigation, Axios, TanStack Query, React Hook Form, Expo Location/Image Picker/Secure Store, React Native Maps.
+- Mobile: React Native with Expo and TypeScript, React Navigation, Axios, TanStack Query, React Hook Form, Expo Location/Image Picker/Secure Store, React Native Maps.
 - Backend: Python, FastAPI, Uvicorn, Pydantic, SQLAlchemy 2, Alembic, PyMySQL, PyJWT, Argon2/bcrypt.
 - Analytics: pandas, NumPy, scikit-learn, joblib.
 - Database: MySQL 8.
