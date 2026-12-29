@@ -19,6 +19,7 @@ import { OfficerMapScreen } from '../screens/OfficerMapScreen';
 import { StaffTasksScreen } from '../screens/StaffTasksScreen';
 import { StaffTaskDetailScreen } from '../screens/StaffTaskDetailScreen';
 import { NotificationsScreen } from '../screens/NotificationsScreen';
+import { AdminScreen } from '../screens/AdminScreen';
 import { colors } from '../theme/theme';
 
 const AuthStack = createNativeStackNavigator();
@@ -140,6 +141,24 @@ function MainNavigator() {
         </MainTabs.Screen>
         <MainTabs.Screen name="History" component={RoleHomeScreen} options={{ title: 'History' }} />
         <MainTabs.Screen name="Alerts" component={NotificationsScreen} />
+        <MainTabs.Screen name="Profile" component={ProfileScreen} />
+      </MainTabs.Navigator>
+    );
+  }
+  if (user?.role === 'ADMIN') {
+    return (
+      <MainTabs.Navigator
+        screenOptions={{
+          headerStyle: { backgroundColor: colors.primary },
+          headerTintColor: '#FFFFFF',
+          tabBarActiveTintColor: colors.primary,
+          tabBarInactiveTintColor: colors.muted,
+        }}
+      >
+        <MainTabs.Screen name="Users" component={AdminScreen} options={{ title: 'Users' }} />
+        <MainTabs.Screen name="Departments" component={AdminScreen} options={{ title: 'Departments' }} />
+        <MainTabs.Screen name="Wards" component={AdminScreen} options={{ title: 'Wards' }} />
+        <MainTabs.Screen name="Categories" component={AdminScreen} options={{ title: 'Categories' }} />
         <MainTabs.Screen name="Profile" component={ProfileScreen} />
       </MainTabs.Navigator>
     );

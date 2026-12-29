@@ -52,9 +52,9 @@
 
 ## Phase 7: Admin
 
-- [ ] Build user, department, ward and category management.
-- [ ] Deactivate users and master records rather than hard-delete.
-- [ ] Build audit log viewing and tests.
+- [x] Build user, department, ward and category management.
+- [x] Deactivate users and master records rather than hard-delete.
+- [x] Build audit log viewing and tests (12 backend tests passing).
 
 ## Phase 8: Duplicate detection and rule priority
 
