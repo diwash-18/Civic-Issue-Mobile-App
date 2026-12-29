@@ -5,6 +5,7 @@ from sqlalchemy.orm import Session
 
 from app.core.database import get_db
 from app.core.dependencies import get_current_user
+from app.core.dependencies import require_roles
 from app.schemas.reports import (
     CategoryResponse,
     FeedbackRequest,
@@ -19,6 +20,7 @@ from app.schemas.reports import (
     SupportResponse,
     WardResponse,
 )
+from app.schemas.officer import AssignmentRequest, DepartmentResponse, PriorityRequest, StaffResponse, StatusChangeRequest
 from app.services.report_service import ReportError, ReportService
 
 
@@ -153,3 +155,62 @@ def submit_feedback(
         return FeedbackResponse.model_validate(feedback)
     except ReportError as error:
         raise_report_error(error)
+
+
+@router.patch("/api/v1/reports/{report_id}/status", response_model=ReportResponse)
+def change_report_status(
+    report_id: int,
+    payload: StatusChangeRequest,
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(require_roles("OFFICER")),
+):
+    try:
+        report = ReportService(db).change_status(report_id, user, payload.status, payload.remark)
+        return ReportResponse.model_validate(report)
+    except ReportError as error:
+        raise_report_error(error)
+
+
+@router.patch("/api/v1/reports/{report_id}/priority", response_model=ReportResponse)
+def override_report_priority(
+    report_id: int,
+    payload: PriorityRequest,
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(require_roles("OFFICER")),
+):
+    try:
+        report = ReportService(db).override_priority(report_id, user, payload.priority)
+        return ReportResponse.model_validate(report)
+    except ReportError as error:
+        raise_report_error(error)
+
+
+@router.post("/api/v1/reports/{report_id}/assign", response_model=ReportResponse)
+def assign_report(
+    report_id: int,
+    payload: AssignmentRequest,
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(require_roles("OFFICER")),
+):
+    try:
+        report = ReportService(db).assign(report_id, user, payload.department_id, payload.staff_id, payload.note)
+        return ReportResponse.model_validate(report)
+    except ReportError as error:
+        raise_report_error(error)
+
+
+@router.get("/api/v1/departments", response_model=list[DepartmentResponse])
+def officer_departments(
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(require_roles("OFFICER", "ADMIN")),
+):
+    return [DepartmentResponse.model_validate(row) for row in ReportService(db).list_departments()]
+
+
+@router.get("/api/v1/departments/{department_id}/staff", response_model=list[StaffResponse])
+def department_staff(
+    department_id: int,
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(require_roles("OFFICER", "ADMIN")),
+):
+    return [StaffResponse.model_validate(row) for row in ReportService(db).list_staff(department_id)]

@@ -3,7 +3,7 @@ from datetime import datetime
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.models import CivicReport, IssueCategory, ReportAttachment, ReportStatusHistory, ReportSupport, Ward
+from app.models import CivicReport, Department, IssueCategory, Notification, ReportAssignment, ReportAttachment, ReportStatusHistory, ReportSupport, User, Ward
 from app.repositories.base import BaseRepository
 
 
@@ -97,3 +97,33 @@ class ReportRepository(BaseRepository[CivicReport]):
 
     def history(self, report_id: int) -> list[ReportStatusHistory]:
         return list(self._session.scalars(select(ReportStatusHistory).where(ReportStatusHistory.report_id == report_id).order_by(ReportStatusHistory.changed_at.desc())))
+
+    def list_departments(self) -> list[Department]:
+        return list(self._session.scalars(
+            select(Department).where(Department.is_active == True).order_by(Department.name)
+        ))
+
+    def get_department(self, department_id: int) -> Department | None:
+        return self._session.get(Department, department_id)
+
+    def list_staff(self, department_id: int | None = None) -> list[User]:
+        query = select(User).where(User.role == "STAFF", User.is_active == True)
+        if department_id is not None:
+            query = query.where(User.department_id == department_id)
+        return list(self._session.scalars(query.order_by(User.full_name)))
+
+    def get_active_staff(self, staff_id: int, department_id: int) -> User | None:
+        return self._session.scalar(select(User).where(
+            User.id == staff_id,
+            User.role == "STAFF",
+            User.is_active == True,
+            User.department_id == department_id,
+        ))
+
+    def add_assignment(self, assignment: ReportAssignment) -> ReportAssignment:
+        self._session.add(assignment)
+        self._session.flush()
+        return assignment
+
+    def add_notification(self, notification: Notification) -> None:
+        self._session.add(notification)

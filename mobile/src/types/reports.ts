@@ -81,3 +81,18 @@ export interface CreateReportInput {
   address: string | null;
   near_sensitive: boolean;
 }
+
+export interface Department {
+  id: number;
+  name: string;
+  contact: string | null;
+  is_active: boolean;
+}
+
+export interface DepartmentStaff {
+  id: number;
+  full_name: string;
+  email: string;
+  department_id: number | null;
+  is_active: boolean;
+}

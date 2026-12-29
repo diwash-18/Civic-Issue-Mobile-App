@@ -1,6 +1,6 @@
 import { api } from './client';
 import { mockCategories, mockCreateReport, mockReportDetail, mockReportList, mockWards } from '../mocks/reportMocks';
-import { Category, CreateReportInput, ReportDetail, ReportList, ReportSummary, Ward } from '../types/reports';
+import { Category, CreateReportInput, Department, DepartmentStaff, ReportDetail, ReportList, ReportSummary, Ward } from '../types/reports';
 
 const useMocks = () => process.env.EXPO_PUBLIC_USE_MOCKS === 'true';
 
@@ -47,5 +47,28 @@ export const reportService = {
   async feedback(reportId: number, rating: number, comment: string): Promise<void> {
     if (useMocks()) return;
     await api.post(`/reports/${reportId}/feedback`, { rating, comment: comment || null });
+  },
+  async changeStatus(reportId: number, status: string, remark?: string): Promise<ReportSummary> {
+    if (useMocks()) return mockReportDetail(reportId);
+    return (await api.patch(`/reports/${reportId}/status`, { status, remark: remark || null })).data;
+  },
+  async overridePriority(reportId: number, priority: 'LOW' | 'MEDIUM' | 'HIGH'): Promise<ReportSummary> {
+    if (useMocks()) return mockReportDetail(reportId);
+    return (await api.patch(`/reports/${reportId}/priority`, { priority })).data;
+  },
+  async assign(reportId: number, departmentId: number, staffId: number | null, note: string): Promise<ReportSummary> {
+    if (useMocks()) return mockReportDetail(reportId);
+    return (await api.post(`/reports/${reportId}/assign`, { department_id: departmentId, staff_id: staffId, note: note || null })).data;
+  },
+  async departments(): Promise<Department[]> {
+    if (useMocks()) return [
+      { id: 1, name: 'Roads', contact: 'roads@example.com', is_active: true },
+      { id: 2, name: 'Sanitation', contact: 'sanitation@example.com', is_active: true },
+    ];
+    return (await api.get('/departments')).data;
+  },
+  async departmentStaff(departmentId: number): Promise<DepartmentStaff[]> {
+    if (useMocks()) return [{ id: 3, full_name: 'Ramesh Staff', email: 'staff@example.com', department_id: departmentId, is_active: true }];
+    return (await api.get(`/departments/${departmentId}/staff`)).data;
   },
 };

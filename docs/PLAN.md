@@ -40,9 +40,9 @@
 
 ## Phase 5: Officer
 
-- [ ] Build officer queue, detail, verification and information-request flows.
-- [ ] Add reject reason, priority override, department/staff assignment and close.
-- [ ] Add department/staff listing endpoints and officer map view.
+- [x] Build officer queue, detail, verification and information-request flows.
+- [x] Add reject reason, priority override, department/staff assignment and close.
+- [x] Add department/staff listing endpoints and officer map view (10 backend tests passing).
 
 ## Phase 6: Staff and notifications
 

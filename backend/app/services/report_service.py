@@ -9,6 +9,7 @@ from app.models import (
     CivicReport,
     IssueCategory,
     Notification,
+    ReportAssignment,
     ReportAttachment,
     ReportFeedback,
     ReportStatusHistory,
@@ -99,9 +100,120 @@ class ReportService:
             raise ReportError(404, "REPORT_NOT_FOUND", "Report was not found")
         if user.role == "CITIZEN" and report.citizen_id != user.id:
             raise ReportError(403, "REPORT_FORBIDDEN", "You cannot view another citizen's report")
-        if user.role == "STAFF":
-            assignment = self.session.query(type(report)).first()
+        if user.role == "OFFICER" and user.ward_id is not None and report.ward_id != user.ward_id:
+            raise ReportError(403, "REPORT_WARD_FORBIDDEN", "This report is outside your ward")
         return report
+
+    def change_status(self, report_id: int, user, new_status: str, remark: str | None) -> CivicReport:
+        if user.role != "OFFICER":
+            raise ReportError(403, "REPORT_OFFICER_ONLY", "Only officers can change report status")
+        report = self.get_owned_or_visible(report_id, user)
+        allowed = {
+            "SUBMITTED": {"UNDER_REVIEW"},
+            "UNDER_REVIEW": {"NEEDS_INFORMATION", "ASSIGNED", "REJECTED"},
+            "NEEDS_INFORMATION": {"UNDER_REVIEW", "REJECTED"},
+            "ASSIGNED": {"IN_PROGRESS", "ON_HOLD"},
+            "IN_PROGRESS": {"ON_HOLD", "RESOLVED"},
+            "ON_HOLD": {"IN_PROGRESS"},
+            "RESOLVED": {"CLOSED", "REOPENED"},
+            "REOPENED": {"UNDER_REVIEW"},
+            "REJECTED": set(),
+            "CLOSED": set(),
+        }
+        if new_status not in allowed.get(report.status, set()):
+            raise ReportError(409, "REPORT_TRANSITION_CONFLICT", f"{report.status} cannot change to {new_status}")
+        if new_status in {"REJECTED", "ON_HOLD"} and not (remark and remark.strip()):
+            raise ReportError(422, "REPORT_REASON_REQUIRED", f"{new_status} requires a reason")
+        if new_status == "RESOLVED" and not (remark and remark.strip()):
+            raise ReportError(422, "REPORT_REMARK_REQUIRED", "RESOLVED requires a remark")
+
+        old_status = report.status
+        report.status = new_status
+        report.updated_at = datetime.now(timezone.utc)
+        if new_status == "RESOLVED":
+            report.resolved_at = datetime.now(timezone.utc)
+        self.repo.add_history(ReportStatusHistory(
+            report_id=report.id,
+            old_status=old_status,
+            new_status=new_status,
+            changed_by=user.id,
+            remark=remark.strip() if remark else None,
+            changed_at=datetime.now(timezone.utc),
+        ))
+        self.repo.add_notification(Notification(
+            user_id=report.citizen_id,
+            report_id=report.id,
+            message=f"{report.ref_code} status changed to {new_status}",
+            is_read=False,
+            created_at=datetime.now(timezone.utc),
+        ))
+        self.session.commit()
+        self.session.refresh(report)
+        return report
+
+    def override_priority(self, report_id: int, user, priority: str) -> CivicReport:
+        if user.role != "OFFICER":
+            raise ReportError(403, "REPORT_OFFICER_ONLY", "Only officers can override priority")
+        if priority not in {"LOW", "MEDIUM", "HIGH"}:
+            raise ReportError(422, "PRIORITY_INVALID", "Priority must be LOW, MEDIUM or HIGH")
+        report = self.get_owned_or_visible(report_id, user)
+        report.priority = priority
+        report.updated_at = datetime.now(timezone.utc)
+        self.session.commit()
+        self.session.refresh(report)
+        return report
+
+    def assign(self, report_id: int, user, department_id: int, staff_id: int | None, note: str | None) -> CivicReport:
+        if user.role != "OFFICER":
+            raise ReportError(403, "REPORT_OFFICER_ONLY", "Only officers can assign reports")
+        report = self.get_owned_or_visible(report_id, user)
+        department = self.repo.get_department(department_id)
+        if department is None or not department.is_active:
+            raise ReportError(404, "DEPARTMENT_NOT_FOUND", "Department was not found")
+        if report.status not in {"UNDER_REVIEW", "NEEDS_INFORMATION", "ASSIGNED"}:
+            raise ReportError(409, "REPORT_TRANSITION_CONFLICT", "The report cannot be assigned from this status")
+        if staff_id is not None:
+            staff = self.repo.get_active_staff(staff_id, department_id)
+            if staff is None:
+                raise ReportError(422, "STAFF_INVALID", "Staff member is invalid or belongs to another department")
+        else:
+            staff = None
+        now = datetime.now(timezone.utc)
+        old_status = report.status
+        report.status = "ASSIGNED"
+        report.updated_at = now
+        self.repo.add_assignment(ReportAssignment(
+            report_id=report.id,
+            department_id=department.id,
+            staff_id=staff.id if staff else None,
+            assigned_by=user.id,
+            note=note.strip() if note else None,
+            assigned_at=now,
+        ))
+        self.repo.add_history(ReportStatusHistory(
+            report_id=report.id,
+            old_status=old_status,
+            new_status="ASSIGNED",
+            changed_by=user.id,
+            remark=note.strip() if note else "Report assigned",
+            changed_at=now,
+        ))
+        self.repo.add_notification(Notification(
+            user_id=report.citizen_id,
+            report_id=report.id,
+            message=f"{report.ref_code} was assigned to {department.name}",
+            is_read=False,
+            created_at=now,
+        ))
+        self.session.commit()
+        self.session.refresh(report)
+        return report
+
+    def list_departments(self):
+        return self.repo.list_departments()
+
+    def list_staff(self, department_id: int | None):
+        return self.repo.list_staff(department_id)
 
     def can_support(self, report: CivicReport) -> bool:
         return report.status not in {"CLOSED", "REJECTED"}
