@@ -1,6 +1,6 @@
 # Smart Civic Issue Reporting with Predictive Analytics - Software Requirement Specification
 
-Source: Civic_Issue_Mobile_SRS.pdf (29 pages, complete text extraction)
+Source: [Civic_Issue_Mobile_SRS.pdf](Civic_Issue_Mobile_SRS.pdf) (29 pages, complete text extraction)
 
 ## Page 1
 

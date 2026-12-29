@@ -4,6 +4,7 @@ Smart Civic Issue Reporting with Predictive Analytics is a proposed civic report
 
 ## Project documents
 
+- [`docs/Civic_Issue_Mobile_SRS.pdf`](docs/Civic_Issue_Mobile_SRS.pdf) — original requirements document.
 - [`docs/SRS.md`](docs/SRS.md) — complete Markdown text extracted from the source SRS.
 - [`docs/PLAN.md`](docs/PLAN.md) — staged build plan, Must features first.
 - [`AGENTS.md`](AGENTS.md) — concise repository guidance.
@@ -22,8 +23,22 @@ Citizen, Officer, Department Staff and Admin are separate roles. Department Staf
 
 ## Current state
 
-This repository contains planning documents and an empty backend scaffold only. `mobile/` is intentionally empty so Expo can initialize it. No application code has been added.
+The backend currently contains only its FastAPI health endpoint and MySQL connectivity check. `mobile/` is intentionally empty so Expo can initialize it. No login, database models or other application features have been added.
 
-Backend environment settings are documented in [`backend/.env.example`](backend/.env.example). Copy it to `backend/.env` for local configuration and set credentials locally; never commit `.env`.
+Backend environment settings are documented in [`backend/.env.example`](backend/.env.example). Set the local MySQL credentials in `backend/.env`; never commit `.env`.
+
+From PowerShell:
+
+```powershell
+Set-Location backend
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+Copy-Item .env.example .env
+# Set DB_PASSWORD in .env if the MySQL account requires one.
+uvicorn app.main:app --reload
+```
+
+Check `http://127.0.0.1:8000/api/v1/health`. It returns HTTP 503 and `database_connected: false` when the configured MySQL connection fails.
 
 Refer to the SRS for setup and testing details before implementation.
