@@ -1,4 +1,4 @@
-from datetime import datetime
+from datetime import datetime, timezone
 from decimal import Decimal
 from typing import Optional
 
@@ -8,7 +8,8 @@ from sqlalchemy.orm import Mapped, mapped_column
 from app.models.base import Base
 
 
-UTC_NOW = datetime.utcnow
+def UTC_NOW() -> datetime:
+    return datetime.now(timezone.utc)
 
 
 class Ward(Base):

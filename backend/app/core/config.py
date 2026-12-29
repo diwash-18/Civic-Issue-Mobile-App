@@ -19,6 +19,10 @@ class Settings(BaseSettings):
     db_password: str = Field(default="", repr=False)
     app_env: str = "development"
     demo_password: str = Field(default="change-me-for-local-demo", repr=False)
+    jwt_secret: str = Field(default="development-only-change-this-secret", repr=False)
+    jwt_access_minutes: int = 15
+    jwt_refresh_days: int = 7
+    cors_origins: str = "http://localhost:8081,http://127.0.0.1:8081"
 
     @property
     def database_url(self) -> URL:

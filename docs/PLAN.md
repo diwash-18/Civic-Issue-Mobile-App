@@ -19,10 +19,10 @@
 
 ## Phase 2: Authentication backend
 
-- [ ] Implement citizen registration and login.
-- [ ] Implement refresh, logout, me, profile update and password change.
-- [ ] Add Argon2/bcrypt passwords, JWT, role dependencies and login rate limiting.
-- [ ] Add CORS and backend authentication tests.
+- [x] Implement citizen registration and login.
+- [x] Implement refresh, logout, me, profile update and password change.
+- [x] Add Argon2/bcrypt passwords, JWT, role dependencies and login rate limiting.
+- [x] Add CORS and backend authentication tests (6 passed).
 
 ## Phase 3: Mobile foundation and login
 
