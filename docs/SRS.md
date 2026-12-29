@@ -257,8 +257,8 @@ Update work progress No Yes Assigned only No
 Reopen or close feedback Own only Yes No No
 Manage users and master data No No No Yes
 View analytics Public summary Yes Limited Yes
-For a first release you may merge Department Staff into Officer (3 roles). Only an admin can create officer,
-staff and admin accounts.
+The project keeps CITIZEN, OFFICER, DEPARTMENT STAFF and ADMIN as distinct roles. Staff screens are
+built after the Officer flow. Only an admin can create officer, staff and admin accounts.
 
 
 ## Page 10

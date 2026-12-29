@@ -1,98 +1,88 @@
-# Build Plan
+# Master Build Plan
+
+The project follows the master prompt phases in order. Stop after each completed phase and wait for `continue`.
 
 ## Phase 0: Check the current state
 
-- [x] Inspect the repository and confirm Node 22.13+ or 24.3+ (Node 24.22.3 confirmed).
-- [x] Call `GET /api/v1/health` and confirm MySQL connection behavior (HTTP 200; database connected).
-- [x] If database access fails, stop and provide local `.env` instructions without asking for the password in chat (not required).
-- [x] Ask for the Expo SDK supported by the user's Expo Go app (Expo Go SDK 58 confirmed).
-- [x] Rewrite this plan to match the implementation phases.
+- [x] Inspect the repository and existing scaffold.
+- [x] Confirm Node.js: v24.22.3 satisfies the 24.3+ requirement.
+- [x] Call `GET /api/v1/health`: MySQL is connected and the endpoint returned HTTP 200.
+- [x] Confirm the phone uses Expo Go SDK 58.
+- [x] Rewrite this plan to match the master phases.
+- [x] Commit and push the Phase 0 documentation updates.
 
 ## Phase 1: Database
 
-- [x] Create SQLAlchemy models and Alembic migrations for every table in the SRS, including `report_supports`, `refresh_tokens`, `hotspots` and `report_feedback`.
-- [x] Add indexes and foreign keys.
-- [x] Keep `database/schema.sql` synchronized with migrations.
-- [x] Create fixed-seed mock JSON files under `database/mock_data/`.
-- [x] Create `database/generate_mock_data.py`, safe `database/seed.py`, and `database/README.md`.
-- [x] Seed about 300 realistic fictional Chandragiri reports and verify row counts (300; 15 wards).
+- [ ] Create all SRS tables, including `report_supports`, `refresh_tokens`, `hotspots`, and `report_feedback`.
+- [ ] Add indexes, foreign keys, Alembic migrations and `database/schema.sql`.
+- [ ] Add separate JSON mock-data files and fixed-seed generation.
+- [ ] Add the safe, repeatable seed script and database documentation.
+- [ ] Verify mock row counts and migration consistency.
 
-## Phase 2: Authentication backend
+## Phase 2: Authentication - backend
 
-- [x] Implement citizen registration and login.
-- [x] Implement refresh, logout, me, profile update and password change.
-- [x] Add Argon2/bcrypt passwords, JWT, role dependencies and login rate limiting.
-- [x] Add CORS and backend authentication tests (6 passed).
+- [ ] Implement register, login, refresh, logout, profile and change-password endpoints.
+- [ ] Add Argon2/bcrypt passwords, JWTs and role dependencies.
+- [ ] Add login rate limiting, CORS and backend tests.
 
 ## Phase 3: Mobile foundation and login
 
-- [x] Create the Expo TypeScript blank app in `mobile/` matching Expo Go SDK 58.
-- [x] Add theme, reusable components, secure token storage, typed API client and token refresh.
-- [x] Add mock switch, role navigation, Splash, Login, Register and Profile.
-- [x] Configure the laptop LAN API URL and verify Expo Metro plus Android bundle startup (phone smoke test pending).
+- [ ] Scaffold Expo in `mobile/` with the blank TypeScript template for the confirmed Expo SDK.
+- [ ] Add the theme, reusable components, secure token storage and typed API client.
+- [ ] Add token refresh, mock switch and role-based navigation.
+- [ ] Build Splash, Login, Register and Profile screens.
+- [ ] Run the app on a physical phone over LAN against the real backend.
 
 ## Phase 4: Citizen reporting
 
-- [x] Build wards/categories and report creation with photos and map location.
-- [x] Add sensitive-place flag, Home, My Reports, detail timeline and filters.
-- [x] Add support, information replies, feedback and reopen.
-- [x] Build backend endpoints and tests together and connect mobile screens (9 backend tests passing).
+- [ ] Build ward/category, report creation, photo, location and sensitive-place endpoints.
+- [ ] Build Home, My Reports, report detail, timeline and report search/filter screens.
+- [ ] Add support, information replies, feedback and reopening.
+- [ ] Add complete loading, empty, error and retry states.
 
 ## Phase 5: Officer
 
-- [x] Build officer queue, detail, verification and information-request flows.
-- [x] Add reject reason, priority override, department/staff assignment and close.
-- [x] Add department/staff listing endpoints and officer map view (10 backend tests passing).
+- [ ] Build queue, detail, verify, information, reject, priority, assignment and close endpoints.
+- [ ] Add department and department-staff list endpoints.
+- [ ] Build queue, detail and map screens.
 
 ## Phase 6: Staff and notifications
 
-- [x] Build task list/detail, progress updates and ON_HOLD reason.
-- [x] Add resolve proof photos and status history.
-- [x] Build in-app notifications, unread count and mark-as-read (11 backend tests passing).
+- [ ] Build staff task list/detail, progress, on-hold, resolution and proof-photo endpoints.
+- [ ] Build Staff task screens after the Officer flow.
+- [ ] Add notifications, unread count and mark-as-read endpoints/screens.
 
 ## Phase 7: Admin
 
-- [x] Build user, department, ward and category management.
-- [x] Deactivate users and master records rather than hard-delete.
-- [x] Build audit log viewing and tests (12 backend tests passing).
+- [ ] Build list/create/edit/deactivate endpoints for users, departments, wards and categories.
+- [ ] Build Admin screens and audit-log endpoints.
 
 ## Phase 8: Duplicate detection and rule priority
 
-- [ ] Implement from-scratch character n-gram TF-IDF/cosine duplicate detection.
-- [ ] Compare it with scikit-learn in tests.
-- [ ] Add duplicate check and officer confirm/dismiss merge workflow.
-- [ ] Implement rule priority suggestions.
+- [ ] Implement character n-gram TF-IDF/cosine detection from scratch and compare it in tests.
+- [ ] Implement candidate filters and the officer duplicate decision workflow.
+- [ ] Implement rule-based LOW/MEDIUM/HIGH priority.
 
 ## Phase 9: Random Forest priority
 
-- [ ] Create training script and stratified 80/20 split.
-- [ ] Report accuracy, precision, recall, F1 and confusion matrix.
-- [ ] Save the joblib model and keep rule fallback.
-- [ ] Write synthetic-data results to `docs/EVALUATION.md`.
+- [ ] Create training, stratified 80/20 evaluation and joblib model saving.
+- [ ] Report accuracy, precision, recall, F1 and confusion matrix in `docs/EVALUATION.md`.
+- [ ] State that the evaluation data is synthetic.
 
 ## Phase 10: Hotspots and dashboard
 
-- [ ] Implement from-scratch haversine DBSCAN and compare with scikit-learn.
-- [ ] Add summary, category, ward, status and resolution analytics.
-- [ ] Add overdue reports, monthly trend, 3-month forecast and hotspot map.
+- [ ] Implement DBSCAN/haversine from scratch and compare it with scikit-learn.
+- [ ] Build summary, category, ward, status, resolution, overdue, monthly trend and forecast endpoints.
+- [ ] Build dashboard charts and hotspot map.
 
 ## Phase 11: Quality and security
 
-- [ ] Review all protected endpoints for role and ownership.
-- [ ] Validate files and inputs and standardize safe JSON errors.
-- [ ] Remove photo location metadata and add consent/not-for-emergencies notices.
-- [ ] Run end-to-end tests for all roles and fix relevant warnings.
+- [ ] Review all endpoints for role, ownership, input and file safety.
+- [ ] Remove photo location metadata and add consent/not-for-emergency notices.
+- [ ] Test the complete report-to-closed flow for every role.
 
 ## Phase 12: Documentation and delivery
 
-- [ ] Update README setup instructions and write `docs/API.md`.
-- [ ] Add Mermaid use-case, class, ER, DFD, sequence and architecture diagrams.
-- [ ] Write `docs/TEST_REPORT.md` and the demo script.
-- [ ] Document Android APK/EAS Build steps and Google Maps key setup.
-- [ ] Document known limitations.
-
-## Not in scope
-
-- [ ] Payments, chat, public comments or staff live tracking.
-- [ ] Automatic rejection/merge or image classification.
-- [ ] Remote push notifications in Expo Go.
+- [ ] Update setup documentation, API docs and Mermaid diagrams.
+- [ ] Add `docs/TEST_REPORT.md`, demo script and known limitations.
+- [ ] Document Android APK/EAS Build and Google Maps API setup.
