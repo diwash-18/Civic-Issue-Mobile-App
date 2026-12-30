@@ -65,9 +65,9 @@ The project follows the master prompt phases in order. Stop after each completed
 
 ## Phase 9: Random Forest priority
 
-- [ ] Create training, stratified 80/20 evaluation and joblib model saving.
-- [ ] Report accuracy, precision, recall, F1 and confusion matrix in `docs/EVALUATION.md`.
-- [ ] State that the evaluation data is synthetic.
+- [x] Create training, stratified 80/20 evaluation and joblib model saving.
+- [x] Report accuracy, precision, recall, F1 and confusion matrix in `docs/EVALUATION.md`.
+- [x] State that the evaluation data is synthetic.
 
 ## Phase 10: Hotspots and dashboard
 

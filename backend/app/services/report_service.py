@@ -17,7 +17,7 @@ from app.models import (
     ReportSupport,
 )
 from app.analytics.duplicate import DuplicateDetector
-from app.analytics.priority import PriorityStrategy, RulePriority
+from app.analytics.priority import ForestPriority, PriorityStrategy, RulePriority
 from app.repositories.report_repository import ReportRepository
 
 
@@ -29,10 +29,32 @@ class ReportError(Exception):
 
 
 class PriorityInput:
-    def __init__(self, severity: int, supporter_count: int, near_sensitive: bool):
+    def __init__(
+        self,
+        severity: int,
+        supporter_count: int,
+        near_sensitive: bool,
+        category_id: int = 0,
+        ward_id: int = 0,
+        reopen_count: int = 0,
+        title: str = "",
+        description: str = "",
+    ):
         self.severity = severity
         self.supporter_count = supporter_count
         self.near_sensitive = near_sensitive
+        self.category_id = category_id
+        self.ward_id = ward_id
+        self.reopen_count = reopen_count
+        text = f"{title} {description}".lower()
+        self.keyword_flags = {
+            "danger": "danger" in text,
+            "accident": "accident" in text,
+            "flood": "flood" in text,
+        }
+        created = datetime.now(timezone.utc)
+        self.hour = created.hour
+        self.month = created.month
 
 
 class ReportService:
@@ -45,7 +67,7 @@ class ReportService:
         self.session = session
         self.repo = ReportRepository(session)
         self.duplicate_detector = duplicate_detector or DuplicateDetector()
-        self.priority_strategy = priority_strategy or RulePriority()
+        self.priority_strategy = priority_strategy or ForestPriority(RulePriority())
 
     def list_wards(self):
         return self.repo.list_wards()
@@ -72,6 +94,11 @@ class ReportService:
             severity=category.severity,
             supporter_count=0,
             near_sensitive=data.near_sensitive,
+            category_id=category.id,
+            ward_id=ward.id,
+            reopen_count=0,
+            title=data.title,
+            description=data.description,
         ))
         due_at = now + timedelta(hours=category.sla_hours or 72)
         report = CivicReport(
