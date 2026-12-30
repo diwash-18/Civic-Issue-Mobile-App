@@ -13,55 +13,55 @@ The project follows the master prompt phases in order. Stop after each completed
 
 ## Phase 1: Database
 
-- [ ] Create all SRS tables, including `report_supports`, `refresh_tokens`, `hotspots`, and `report_feedback`.
-- [ ] Add indexes, foreign keys, Alembic migrations and `database/schema.sql`.
-- [ ] Add separate JSON mock-data files and fixed-seed generation.
-- [ ] Add the safe, repeatable seed script and database documentation.
-- [ ] Verify mock row counts and migration consistency.
+- [x] Create all SRS tables, including `report_supports`, `refresh_tokens`, `hotspots`, and `report_feedback`.
+- [x] Add indexes, foreign keys, Alembic migrations and `database/schema.sql`.
+- [x] Add separate JSON mock-data files and fixed-seed generation.
+- [x] Add the safe, repeatable seed script and database documentation.
+- [x] Verify mock row counts and migration consistency.
 
 ## Phase 2: Authentication - backend
 
-- [ ] Implement register, login, refresh, logout, profile and change-password endpoints.
-- [ ] Add Argon2/bcrypt passwords, JWTs and role dependencies.
-- [ ] Add login rate limiting, CORS and backend tests.
+- [x] Implement register, login, refresh, logout, profile and change-password endpoints.
+- [x] Add Argon2/bcrypt passwords, JWTs and role dependencies.
+- [x] Add login rate limiting, CORS and backend tests.
 
 ## Phase 3: Mobile foundation and login
 
-- [ ] Scaffold Expo in `mobile/` with the blank TypeScript template for the confirmed Expo SDK.
-- [ ] Add the theme, reusable components, secure token storage and typed API client.
-- [ ] Add token refresh, mock switch and role-based navigation.
-- [ ] Build Splash, Login, Register and Profile screens.
-- [ ] Run the app on a physical phone over LAN against the real backend.
+- [x] Scaffold Expo in `mobile/` with the blank TypeScript template for the confirmed Expo SDK.
+- [x] Add the theme, reusable components, secure token storage and typed API client.
+- [x] Add token refresh, mock switch and role-based navigation.
+- [x] Build Splash, Login, Register and Profile screens.
+- [x] Run the app on a physical phone over LAN against the real backend.
 
 ## Phase 4: Citizen reporting
 
-- [ ] Build ward/category, report creation, photo, location and sensitive-place endpoints.
-- [ ] Build Home, My Reports, report detail, timeline and report search/filter screens.
-- [ ] Add support, information replies, feedback and reopening.
-- [ ] Add complete loading, empty, error and retry states.
+- [x] Build ward/category, report creation, photo, location and sensitive-place endpoints.
+- [x] Build Home, My Reports, report detail, timeline and report search/filter screens.
+- [x] Add support, information replies, feedback and reopening.
+- [x] Add complete loading, empty, error and retry states.
 
 ## Phase 5: Officer
 
-- [ ] Build queue, detail, verify, information, reject, priority, assignment and close endpoints.
-- [ ] Add department and department-staff list endpoints.
-- [ ] Build queue, detail and map screens.
+- [x] Build queue, detail, verify, information, reject, priority, assignment and close endpoints.
+- [x] Add department and department-staff list endpoints.
+- [x] Build queue, detail and map screens.
 
 ## Phase 6: Staff and notifications
 
-- [ ] Build staff task list/detail, progress, on-hold, resolution and proof-photo endpoints.
-- [ ] Build Staff task screens after the Officer flow.
-- [ ] Add notifications, unread count and mark-as-read endpoints/screens.
+- [x] Build staff task list/detail, progress, on-hold, resolution and proof-photo endpoints.
+- [x] Build Staff task screens after the Officer flow.
+- [x] Add notifications, unread count and mark-as-read endpoints/screens.
 
 ## Phase 7: Admin
 
-- [ ] Build list/create/edit/deactivate endpoints for users, departments, wards and categories.
-- [ ] Build Admin screens and audit-log endpoints.
+- [x] Build list/create/edit/deactivate endpoints for users, departments, wards and categories.
+- [x] Build Admin screens and audit-log endpoints.
 
 ## Phase 8: Duplicate detection and rule priority
 
-- [ ] Implement character n-gram TF-IDF/cosine detection from scratch and compare it in tests.
-- [ ] Implement candidate filters and the officer duplicate decision workflow.
-- [ ] Implement rule-based LOW/MEDIUM/HIGH priority.
+- [x] Implement character n-gram TF-IDF/cosine detection from scratch and compare it in tests.
+- [x] Implement candidate filters and the officer duplicate decision workflow.
+- [x] Implement rule-based LOW/MEDIUM/HIGH priority.
 
 ## Phase 9: Random Forest priority
 

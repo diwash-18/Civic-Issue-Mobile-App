@@ -1,6 +1,6 @@
 import { api } from './client';
 import { mockCategories, mockCreateReport, mockReportDetail, mockReportList, mockWards } from '../mocks/reportMocks';
-import { Category, CreateReportInput, Department, DepartmentStaff, NotificationList, ReportDetail, ReportList, ReportSummary, Ward } from '../types/reports';
+import { Category, CreateReportInput, Department, DepartmentStaff, DuplicateCandidate, DuplicateCheckResponse, NotificationList, ReportDetail, ReportList, ReportSummary, Ward } from '../types/reports';
 
 const useMocks = () => process.env.EXPO_PUBLIC_USE_MOCKS === 'true';
 
@@ -25,6 +25,24 @@ export const reportService = {
   async create(input: CreateReportInput): Promise<ReportSummary> {
     if (useMocks()) return mockCreateReport(input);
     return (await api.post('/reports', input)).data;
+  },
+  async checkDuplicates(input: CreateReportInput): Promise<DuplicateCheckResponse> {
+    if (useMocks()) return { candidates: [], threshold: 0.40 };
+    return (await api.post('/reports/check-duplicates', {
+      category_id: input.category_id,
+      title: input.title,
+      description: input.description,
+      latitude: input.latitude,
+      longitude: input.longitude,
+    })).data;
+  },
+  async reportDuplicates(reportId: number): Promise<DuplicateCandidate[]> {
+    if (useMocks()) return [];
+    return (await api.get(`/reports/${reportId}/duplicates`)).data;
+  },
+  async decideDuplicate(reportId: number, matchedId: number, decision: 'CONFIRMED' | 'DISMISSED'): Promise<ReportSummary> {
+    if (useMocks()) return mockReportDetail(reportId);
+    return (await api.patch(`/duplicates/${reportId}`, { matched_id: matchedId, decision })).data;
   },
   async uploadPhoto(reportId: number, uri: string, mimeType: string): Promise<void> {
     if (useMocks()) return;

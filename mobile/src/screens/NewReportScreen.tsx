@@ -10,6 +10,7 @@ import { FormField } from '../components/FormField';
 import { reportService } from '../api/reportService';
 import { useCreateReport, useWardsAndCategories } from '../hooks/useReports';
 import { colors, spacing } from '../theme/theme';
+import { DuplicateCandidate } from '../types/reports';
 
 export function NewReportScreen({ onCreated }: { onCreated: (refCode: string) => void }) {
   const [message, setMessage] = useState('');
@@ -20,6 +21,8 @@ export function NewReportScreen({ onCreated }: { onCreated: (refCode: string) =>
   const [photos, setPhotos] = useState<{ uri: string; mimeType: string }[]>([]);
   const [wardId, setWardId] = useState<number | null>(null);
   const [categoryId, setCategoryId] = useState<number | null>(null);
+  const [duplicateCandidates, setDuplicateCandidates] = useState<DuplicateCandidate[]>([]);
+  const [duplicateChecked, setDuplicateChecked] = useState(false);
   const { wards, categories } = useWardsAndCategories();
   const create = useCreateReport();
   const { control, handleSubmit } = useForm({ defaultValues: { title: '', description: '', address: '' } });
@@ -43,7 +46,17 @@ export function NewReportScreen({ onCreated }: { onCreated: (refCode: string) =>
     setMessage('');
     if (!wardId || !categoryId) { setMessage('Choose a ward and category.'); return; }
     try {
-      const report = await create.mutateAsync({ category_id: categoryId, ward_id: wardId, title: values.title, description: values.description, latitude, longitude, address: values.address || null, near_sensitive: nearSensitive });
+      const input = { category_id: categoryId, ward_id: wardId, title: values.title, description: values.description, latitude, longitude, address: values.address || null, near_sensitive: nearSensitive };
+      if (!duplicateChecked) {
+        const duplicateResult = await reportService.checkDuplicates(input);
+        setDuplicateCandidates(duplicateResult.candidates);
+        setDuplicateChecked(true);
+        if (duplicateResult.candidates.length > 0) {
+          setMessage('Possible duplicates found. Support an existing report or submit a new report.');
+          return;
+        }
+      }
+      const report = await create.mutateAsync(input);
       for (const photo of photos) await reportService.uploadPhoto(report.id, photo.uri, photo.mimeType);
       setCreatedRef(report.ref_code);
       onCreated(report.ref_code);
@@ -97,9 +110,29 @@ export function NewReportScreen({ onCreated }: { onCreated: (refCode: string) =>
       <AppButton label={nearSensitive ? 'Near school/hospital/road: Yes' : 'Near school/hospital/road: No'} onPress={() => setNearSensitive((value) => !value)} />
       <View style={{ height: spacing.md }} />
       <AppButton label={`Add photo (${photos.length}/3)`} onPress={() => void addPhoto()} disabled={photos.length >= 3} />
+      {duplicateCandidates.length > 0 ? (
+        <View style={styles.duplicates}>
+          <Text style={styles.duplicateTitle}>Possible duplicates</Text>
+          {duplicateCandidates.map((candidate) => (
+            <View key={candidate.report_id} style={styles.duplicateCard}>
+              <Text style={styles.duplicateRef}>{candidate.ref_code}</Text>
+              <Text style={styles.duplicateText}>{candidate.title}</Text>
+              <Text style={styles.duplicateMeta}>Similarity {(candidate.similarity * 100).toFixed(0)}% · {Math.round(candidate.distance_m)} m away</Text>
+              <AppButton label="Support this report" onPress={() => {
+                setMessage('');
+                reportService.support(candidate.report_id).then(() => {
+                  setDuplicateCandidates([]);
+                  setDuplicateChecked(false);
+                  setMessage(`Supported ${candidate.ref_code}.`);
+                }).catch(() => setMessage('Could not support the existing report.'));
+              }} />
+            </View>
+          ))}
+        </View>
+      ) : null}
       {message ? <Text style={styles.error}>{message}</Text> : null}
       <View style={{ height: spacing.md }} />
-      <AppButton label="Submit report" onPress={submit} loading={create.isPending} />
+      <AppButton label={duplicateCandidates.length > 0 ? 'Submit a new report anyway' : 'Check duplicates and submit'} onPress={submit} loading={create.isPending} />
     </ScrollView>
   );
 }
@@ -117,4 +150,10 @@ const styles = StyleSheet.create({
   success: { backgroundColor: '#E8F5E9', borderRadius: 12, padding: spacing.md, marginBottom: spacing.md },
   successTitle: { color: colors.success, fontWeight: '800' },
   successRef: { color: colors.text, marginTop: spacing.xs },
+  duplicates: { marginTop: spacing.md },
+  duplicateTitle: { color: colors.primary, fontSize: 17, fontWeight: '800', marginBottom: spacing.sm },
+  duplicateCard: { backgroundColor: colors.surface, borderRadius: 12, borderWidth: 1, borderColor: colors.border, padding: spacing.md, marginBottom: spacing.sm },
+  duplicateRef: { color: colors.muted, fontSize: 12 },
+  duplicateText: { color: colors.text, fontWeight: '800', marginVertical: spacing.xs },
+  duplicateMeta: { color: colors.warning, marginBottom: spacing.sm },
 });

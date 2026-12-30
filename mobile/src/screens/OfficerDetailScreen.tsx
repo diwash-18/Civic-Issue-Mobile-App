@@ -5,7 +5,7 @@ import { AppButton } from '../components/AppButton';
 import { FormField } from '../components/FormField';
 import { reportService } from '../api/reportService';
 import { useReportDetail } from '../hooks/useReports';
-import { Department, DepartmentStaff } from '../types/reports';
+import { Department, DepartmentStaff, DuplicateCandidate } from '../types/reports';
 import { colors, spacing } from '../theme/theme';
 
 export function OfficerDetailScreen({ reportId, onBack }: { reportId: number; onBack: () => void }) {
@@ -17,8 +17,17 @@ export function OfficerDetailScreen({ reportId, onBack }: { reportId: number; on
   const [remark, setRemark] = useState('');
   const [message, setMessage] = useState('');
   const [busy, setBusy] = useState(false);
+  const [duplicates, setDuplicates] = useState<DuplicateCandidate[]>([]);
+  const [duplicatesLoading, setDuplicatesLoading] = useState(true);
 
   useEffect(() => { reportService.departments().then(setDepartments).catch(() => setMessage('Could not load departments.')); }, []);
+  useEffect(() => {
+    setDuplicatesLoading(true);
+    reportService.reportDuplicates(reportId)
+      .then(setDuplicates)
+      .catch(() => setDuplicates([]))
+      .finally(() => setDuplicatesLoading(false));
+  }, [reportId]);
   useEffect(() => {
     setStaffId(null);
     if (departmentId) reportService.departmentStaff(departmentId).then(setStaff).catch(() => setStaff([]));
@@ -45,6 +54,20 @@ export function OfficerDetailScreen({ reportId, onBack }: { reportId: number; on
         <Text style={styles.status}>{report.status} · {report.priority ?? 'No priority'}</Text>
         <Text style={styles.description}>{report.description}</Text>
       </View>
+      <Text style={styles.section}>Possible duplicates</Text>
+      {duplicatesLoading ? <ActivityIndicator color={colors.primary} /> : null}
+      {!duplicatesLoading && duplicates.length === 0 ? <Text style={styles.muted}>No likely duplicates found.</Text> : null}
+      {duplicates.map((candidate) => (
+        <View key={candidate.report_id} style={styles.card}>
+          <Text style={styles.ref}>{candidate.ref_code}</Text>
+          <Text style={styles.title}>{candidate.title}</Text>
+          <Text style={styles.muted}>Similarity {(candidate.similarity * 100).toFixed(0)}% · {Math.round(candidate.distance_m)} m away</Text>
+          <View style={styles.row}>
+            <AppButton label="Confirm duplicate" tone="danger" loading={busy} onPress={() => run(() => reportService.decideDuplicate(report.id, candidate.report_id, 'CONFIRMED'))} />
+            <AppButton label="Dismiss" loading={busy} onPress={() => run(() => reportService.decideDuplicate(report.id, candidate.report_id, 'DISMISSED'))} />
+          </View>
+        </View>
+      ))}
       <Text style={styles.section}>Actions</Text>
       {report.status === 'SUBMITTED' ? <AppButton label="Verify report" loading={busy} onPress={() => run(() => reportService.changeStatus(report.id, 'UNDER_REVIEW', 'Officer verification'))} /> : null}
       {report.status === 'UNDER_REVIEW' || report.status === 'NEEDS_INFORMATION' ? (
@@ -102,4 +125,5 @@ const styles = StyleSheet.create({
   choice: { minWidth: 96, backgroundColor: colors.muted },
   choiceActive: { backgroundColor: colors.primary },
   error: { color: colors.danger, marginVertical: spacing.md },
+  muted: { color: colors.muted, marginBottom: spacing.sm },
 });

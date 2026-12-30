@@ -8,6 +8,10 @@ from app.core.dependencies import get_current_user
 from app.core.dependencies import require_roles
 from app.schemas.reports import (
     CategoryResponse,
+    DuplicateCandidateResponse,
+    DuplicateCheckRequest,
+    DuplicateCheckResponse,
+    DuplicateDecisionRequest,
     FeedbackRequest,
     FeedbackResponse,
     InformationReplyRequest,
@@ -42,6 +46,45 @@ def wards(db: Annotated[Session, Depends(get_db)], user=Depends(get_current_user
 @router.get("/api/v1/categories", response_model=list[CategoryResponse])
 def categories(db: Annotated[Session, Depends(get_db)], user=Depends(get_current_user)):
     return [CategoryResponse.model_validate(row) for row in ReportService(db).list_categories()]
+
+
+@router.post("/api/v1/reports/check-duplicates", response_model=DuplicateCheckResponse)
+def check_duplicates(
+    payload: DuplicateCheckRequest,
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(get_current_user),
+):
+    if user.role != "CITIZEN":
+        raise_report_error(ReportError(403, "DUPLICATE_CITIZEN_ONLY", "Only citizens can check duplicates"))
+    service = ReportService(db)
+    try:
+        candidates = service.check_duplicates(
+            category_id=payload.category_id,
+            title=payload.title,
+            description=payload.description,
+            latitude=payload.latitude,
+            longitude=payload.longitude,
+        )
+    except ReportError as error:
+        raise_report_error(error)
+    return DuplicateCheckResponse(
+        candidates=[
+            DuplicateCandidateResponse(
+                report_id=candidate.report_id,
+                ref_code=candidate.ref_code,
+                title=candidate.title,
+                status=candidate.status,
+                category_id=candidate.category_id,
+                ward_id=candidate.ward_id,
+                latitude=candidate.latitude,
+                longitude=candidate.longitude,
+                similarity=candidate.similarity,
+                distance_m=candidate.distance_m,
+            )
+            for candidate in candidates
+        ],
+        threshold=service.duplicate_detector.threshold,
+    )
 
 
 @router.post("/api/v1/reports", response_model=ReportResponse, status_code=status.HTTP_201_CREATED)
@@ -97,7 +140,93 @@ def report_detail(report_id: int, db: Annotated[Session, Depends(get_db)], user=
         history=[ReportHistoryResponse.model_validate(row) for row in service.repo.history(report.id)],
         support_count=service.repo.count_supports(report.id),
         supported_by_me=service.repo.get_support(report.id, user.id) is not None,
+        possible_duplicates=[
+            DuplicateCandidateResponse(
+                report_id=candidate.report_id,
+                ref_code=candidate.ref_code,
+                title=candidate.title,
+                status=candidate.status,
+                category_id=candidate.category_id,
+                ward_id=candidate.ward_id,
+                latitude=candidate.latitude,
+                longitude=candidate.longitude,
+                similarity=candidate.similarity,
+                distance_m=candidate.distance_m,
+            )
+            for candidate in service.find_duplicates_for_report(report)
+        ],
     )
+
+
+@router.get("/api/v1/reports/{report_id}/duplicates", response_model=list[DuplicateCandidateResponse])
+def report_duplicates(
+    report_id: int,
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(require_roles("OFFICER")),
+):
+    service = ReportService(db)
+    try:
+        report = service.get_owned_or_visible(report_id, user)
+        candidates = service.find_duplicates_for_report(report)
+    except ReportError as error:
+        raise_report_error(error)
+    return [
+        DuplicateCandidateResponse(
+            report_id=candidate.report_id,
+            ref_code=candidate.ref_code,
+            title=candidate.title,
+            status=candidate.status,
+            category_id=candidate.category_id,
+            ward_id=candidate.ward_id,
+            latitude=candidate.latitude,
+            longitude=candidate.longitude,
+            similarity=candidate.similarity,
+            distance_m=candidate.distance_m,
+        )
+        for candidate in candidates
+    ]
+
+
+@router.patch("/api/v1/duplicates/{report_id}", response_model=ReportResponse)
+def decide_duplicate(
+    report_id: int,
+    payload: DuplicateDecisionRequest,
+    db: Annotated[Session, Depends(get_db)],
+    user=Depends(require_roles("OFFICER")),
+):
+    service = ReportService(db)
+    report = service.repo.get_report(report_id)
+    matched = service.repo.get_report(payload.matched_id)
+    if report is None:
+        raise_report_error(ReportError(404, "REPORT_NOT_FOUND", "Report was not found"))
+    if matched is None:
+        raise_report_error(ReportError(404, "MATCHED_REPORT_NOT_FOUND", "Matched report was not found"))
+    try:
+        report = service.get_owned_or_visible(report_id, user)
+    except ReportError as error:
+        raise_report_error(error)
+    distance_m = service.duplicate_detector.haversine_m(
+        float(report.latitude),
+        float(report.longitude),
+        float(matched.latitude),
+        float(matched.longitude),
+    )
+    similarity = service.duplicate_detector.cosine_similarity(
+        f"{report.title} {report.description}",
+        f"{matched.title} {matched.description}",
+    )
+    try:
+        report = service.decide_duplicate(
+            report_id,
+            payload.matched_id,
+            payload.decision,
+            user,
+            round(distance_m, 2),
+            round(similarity, 4),
+        )
+    except ReportError as error:
+        raise_report_error(error)
+    return ReportResponse.model_validate(report)
 
 
 @router.post("/api/v1/reports/{report_id}/attachments", response_model=ReportAttachmentResponse)

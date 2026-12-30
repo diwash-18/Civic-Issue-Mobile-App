@@ -12,9 +12,12 @@ from app.models import (
     ReportAssignment,
     ReportAttachment,
     ReportFeedback,
+    ReportDuplicate,
     ReportStatusHistory,
     ReportSupport,
 )
+from app.analytics.duplicate import DuplicateDetector
+from app.analytics.priority import PriorityStrategy, RulePriority
 from app.repositories.report_repository import ReportRepository
 
 
@@ -25,10 +28,24 @@ class ReportError(Exception):
         self.message = message
 
 
+class PriorityInput:
+    def __init__(self, severity: int, supporter_count: int, near_sensitive: bool):
+        self.severity = severity
+        self.supporter_count = supporter_count
+        self.near_sensitive = near_sensitive
+
+
 class ReportService:
-    def __init__(self, session: Session):
+    def __init__(
+        self,
+        session: Session,
+        duplicate_detector: DuplicateDetector | None = None,
+        priority_strategy: PriorityStrategy | None = None,
+    ):
         self.session = session
         self.repo = ReportRepository(session)
+        self.duplicate_detector = duplicate_detector or DuplicateDetector()
+        self.priority_strategy = priority_strategy or RulePriority()
 
     def list_wards(self):
         return self.repo.list_wards()
@@ -51,7 +68,11 @@ class ReportService:
             raise ReportError(404, "WARD_NOT_FOUND", "Ward was not found")
 
         ref_code = self._next_ref_code(now.year)
-        suggested_priority = "HIGH" if category.severity == 3 else "MEDIUM" if category.severity == 2 else "LOW"
+        suggested_priority = self.priority_strategy.predict(PriorityInput(
+            severity=category.severity,
+            supporter_count=0,
+            near_sensitive=data.near_sensitive,
+        ))
         due_at = now + timedelta(hours=category.sla_hours or 72)
         report = CivicReport(
             ref_code=ref_code,
@@ -408,3 +429,100 @@ class ReportService:
             created_at=datetime.now(timezone.utc),
         )
         return self.repo.add_attachment(attachment)
+
+    def check_duplicates(
+        self,
+        *,
+        category_id: int,
+        title: str,
+        description: str,
+        latitude: float,
+        longitude: float,
+    ):
+        category = self.repo.get_category(category_id)
+        if category is None or not category.is_active:
+            raise ReportError(404, "CATEGORY_NOT_FOUND", "Category was not found")
+        since = datetime.now(timezone.utc) - timedelta(days=30)
+        reports = self.repo.duplicate_candidates(category_id, since)
+        candidates = [(report, f"{report.title} {report.description}") for report in reports]
+        return self.duplicate_detector.analyze(
+            f"{title} {description}",
+            latitude,
+            longitude,
+            candidates,
+        )
+
+    def find_duplicates_for_report(self, report: CivicReport):
+        since = datetime.now(timezone.utc) - timedelta(days=30)
+        reports = self.repo.duplicate_candidates(report.category_id, since)
+        candidates = [
+            candidate for candidate in reports
+            if candidate.id != report.id
+        ]
+        return self.duplicate_detector.analyze(
+            f"{report.title} {report.description}",
+            float(report.latitude),
+            float(report.longitude),
+            [(candidate, f"{candidate.title} {candidate.description}") for candidate in candidates],
+        )
+
+    def decide_duplicate(
+        self,
+        report_id: int,
+        matched_id: int,
+        decision: str,
+        user,
+        candidate_distance_m: float,
+        candidate_similarity: float,
+    ) -> CivicReport:
+        if user.role != "OFFICER":
+            raise ReportError(403, "DUPLICATE_OFFICER_ONLY", "Only officers can decide duplicates")
+        report = self.get_owned_or_visible(report_id, user)
+        matched = self.repo.get_report(matched_id)
+        if matched is None:
+            raise ReportError(404, "MATCHED_REPORT_NOT_FOUND", "Matched report was not found")
+        if decision not in {"CONFIRMED", "DISMISSED"}:
+            raise ReportError(422, "DUPLICATE_DECISION_INVALID", "Decision must be CONFIRMED or DISMISSED")
+
+        existing = self.repo.get_duplicate(report_id, matched_id)
+        if existing is None:
+            existing = ReportDuplicate(
+                report_id=report_id,
+                matched_id=matched_id,
+                similarity=candidate_similarity,
+                distance_m=candidate_distance_m,
+                decision=decision,
+                decided_by=user.id,
+            )
+            self.repo.add_duplicate(existing)
+        else:
+            existing.decision = decision
+            existing.decided_by = user.id
+            existing.similarity = candidate_similarity
+            existing.distance_m = candidate_distance_m
+
+        if decision == "CONFIRMED":
+            old_status = report.status
+            report.status = "CLOSED"
+            report.updated_at = datetime.now(timezone.utc)
+            remark = f"Confirmed duplicate of {matched.ref_code}"
+            now = datetime.now(timezone.utc)
+            self.repo.add_history(ReportStatusHistory(
+                report_id=report.id,
+                old_status=old_status,
+                new_status="CLOSED",
+                changed_by=user.id,
+                remark=remark,
+                changed_at=now,
+            ))
+            self.repo.add_notification(Notification(
+                user_id=report.citizen_id,
+                report_id=report.id,
+                message=f"{report.ref_code} was confirmed as a duplicate of {matched.ref_code}",
+                is_read=False,
+                created_at=now,
+            ))
+
+        self.session.commit()
+        self.session.refresh(report)
+        return report

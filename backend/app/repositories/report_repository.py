@@ -3,7 +3,19 @@ from datetime import datetime
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 
-from app.models import CivicReport, Department, IssueCategory, Notification, ReportAssignment, ReportAttachment, ReportStatusHistory, ReportSupport, User, Ward
+from app.models import (
+    CivicReport,
+    Department,
+    IssueCategory,
+    Notification,
+    ReportAssignment,
+    ReportAttachment,
+    ReportDuplicate,
+    ReportStatusHistory,
+    ReportSupport,
+    User,
+    Ward,
+)
 from app.repositories.base import BaseRepository
 
 
@@ -172,3 +184,31 @@ class ReportRepository(BaseRepository[CivicReport]):
 
     def add_notification(self, notification: Notification) -> None:
         self._session.add(notification)
+
+    def duplicate_candidates(self, category_id: int, since: datetime) -> list[CivicReport]:
+        open_statuses = ("SUBMITTED", "UNDER_REVIEW", "NEEDS_INFORMATION", "ASSIGNED", "IN_PROGRESS", "ON_HOLD", "REOPENED")
+        return list(self._session.scalars(
+            select(CivicReport).where(
+                CivicReport.category_id == category_id,
+                CivicReport.status.in_(open_statuses),
+                CivicReport.created_at >= since,
+            ).order_by(CivicReport.created_at.desc())
+        ))
+
+    def get_duplicate(self, report_id: int, matched_id: int) -> ReportDuplicate | None:
+        return self._session.scalar(select(ReportDuplicate).where(
+            ReportDuplicate.report_id == report_id,
+            ReportDuplicate.matched_id == matched_id,
+        ))
+
+    def list_duplicates(self, report_id: int) -> list[ReportDuplicate]:
+        return list(self._session.scalars(
+            select(ReportDuplicate).where(
+                (ReportDuplicate.report_id == report_id) | (ReportDuplicate.matched_id == report_id)
+            ).order_by(ReportDuplicate.id.desc())
+        ))
+
+    def add_duplicate(self, duplicate: ReportDuplicate) -> ReportDuplicate:
+        self._session.add(duplicate)
+        self._session.flush()
+        return duplicate

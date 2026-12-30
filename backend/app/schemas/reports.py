@@ -78,11 +78,25 @@ class ReportResponse(BaseModel):
     model_config = {"from_attributes": True}
 
 
+class DuplicateCandidateResponse(BaseModel):
+    report_id: int
+    ref_code: str
+    title: str
+    status: ReportStatus
+    category_id: int
+    ward_id: int
+    latitude: float
+    longitude: float
+    similarity: float
+    distance_m: float
+
+
 class ReportDetailResponse(ReportResponse):
     attachments: list[ReportAttachmentResponse] = []
     history: list[ReportHistoryResponse] = []
     support_count: int = 0
     supported_by_me: bool = False
+    possible_duplicates: list[DuplicateCandidateResponse] = []
 
 
 class ReportListResponse(BaseModel):
@@ -113,3 +127,21 @@ class FeedbackResponse(BaseModel):
 
 class InformationReplyRequest(BaseModel):
     reply: str = Field(min_length=2, max_length=2000)
+
+
+class DuplicateCheckRequest(BaseModel):
+    category_id: int = Field(gt=0)
+    title: str = Field(min_length=5, max_length=150)
+    description: str = Field(min_length=10, max_length=5000)
+    latitude: float = Field(ge=-90, le=90)
+    longitude: float = Field(ge=-180, le=180)
+
+
+class DuplicateCheckResponse(BaseModel):
+    candidates: list[DuplicateCandidateResponse]
+    threshold: float
+
+
+class DuplicateDecisionRequest(BaseModel):
+    matched_id: int = Field(gt=0)
+    decision: Literal["CONFIRMED", "DISMISSED"]

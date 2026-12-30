@@ -113,3 +113,21 @@ export interface NotificationList {
   page_size: number;
   total: number;
 }
+
+export interface DuplicateCandidate {
+  report_id: number;
+  ref_code: string;
+  title: string;
+  status: ReportStatus;
+  category_id: number;
+  ward_id: number;
+  latitude: number;
+  longitude: number;
+  similarity: number;
+  distance_m: number;
+}
+
+export interface DuplicateCheckResponse {
+  candidates: DuplicateCandidate[];
+  threshold: number;
+}
