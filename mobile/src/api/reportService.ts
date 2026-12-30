@@ -1,6 +1,6 @@
 import { api } from './client';
 import { mockCategories, mockCreateReport, mockReportDetail, mockReportList, mockWards } from '../mocks/reportMocks';
-import { Category, CreateReportInput, Department, DepartmentStaff, DuplicateCandidate, DuplicateCheckResponse, NotificationList, ReportDetail, ReportList, ReportSummary, Ward } from '../types/reports';
+import { Category, CreateReportInput, DashboardResponse, Department, DepartmentStaff, DuplicateCandidate, DuplicateCheckResponse, HotspotList, NotificationList, ReportDetail, ReportList, ReportSummary, Ward } from '../types/reports';
 
 const useMocks = () => process.env.EXPO_PUBLIC_USE_MOCKS === 'true';
 
@@ -43,6 +43,30 @@ export const reportService = {
   async decideDuplicate(reportId: number, matchedId: number, decision: 'CONFIRMED' | 'DISMISSED'): Promise<ReportSummary> {
     if (useMocks()) return mockReportDetail(reportId);
     return (await api.patch(`/duplicates/${reportId}`, { matched_id: matchedId, decision })).data;
+  },
+  async dashboard(): Promise<DashboardResponse> {
+    if (useMocks()) {
+      return {
+        summary: { total_reports: 300, submitted: 30, in_progress: 45, resolved: 70, closed: 55, rejected: 20, average_resolution_hours: 72, resolution_rate: 41.67, overdue_count: 12 },
+        by_category: [{ label: 'Pothole / damaged road', count: 60 }, { label: 'Garbage not collected', count: 55 }],
+        by_ward: [{ label: 'Thankot', count: 28 }, { label: 'Satungal', count: 25 }],
+        by_status: [{ label: 'SUBMITTED', count: 30 }, { label: 'RESOLVED', count: 70 }],
+        monthly_trend: [{ label: '2026-01', count: 25 }, { label: '2026-02', count: 28 }, { label: '2026-03', count: 31 }],
+        three_month_forecast: 28,
+      };
+    }
+    return (await api.get('/analytics/summary')).data;
+  },
+  async hotspots(page = 1, pageSize = 20): Promise<HotspotList> {
+    if (useMocks()) {
+      return {
+        items: [{ cluster_id: 1, center_lat: 27.691, center_lon: 85.222, report_count: 18, top_category_id: 1, report_ids: [] }],
+        page,
+        page_size: pageSize,
+        total: 1,
+      };
+    }
+    return (await api.get('/analytics/hotspots', { params: { page, page_size: pageSize } })).data;
   },
   async uploadPhoto(reportId: number, uri: string, mimeType: string): Promise<void> {
     if (useMocks()) return;

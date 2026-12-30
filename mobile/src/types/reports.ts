@@ -131,3 +131,45 @@ export interface DuplicateCheckResponse {
   candidates: DuplicateCandidate[];
   threshold: number;
 }
+
+export interface CountItem {
+  label: string;
+  count: number;
+}
+
+export interface DashboardSummary {
+  total_reports: number;
+  submitted: number;
+  in_progress: number;
+  resolved: number;
+  closed: number;
+  rejected: number;
+  average_resolution_hours: number | null;
+  resolution_rate: number;
+  overdue_count: number;
+}
+
+export interface DashboardResponse {
+  summary: DashboardSummary;
+  by_category: CountItem[];
+  by_ward: CountItem[];
+  by_status: CountItem[];
+  monthly_trend: CountItem[];
+  three_month_forecast: number;
+}
+
+export interface Hotspot {
+  cluster_id: number;
+  center_lat: number;
+  center_lon: number;
+  report_count: number;
+  top_category_id: number | null;
+  report_ids: number[];
+}
+
+export interface HotspotList {
+  items: Hotspot[];
+  page: number;
+  page_size: number;
+  total: number;
+}

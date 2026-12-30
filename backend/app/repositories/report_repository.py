@@ -185,6 +185,12 @@ class ReportRepository(BaseRepository[CivicReport]):
     def add_notification(self, notification: Notification) -> None:
         self._session.add(notification)
 
+    def all_valid_reports(self) -> list[CivicReport]:
+        open_statuses = ("REJECTED",)
+        return list(self._session.scalars(
+            select(CivicReport).where(CivicReport.status.notin_(open_statuses))
+        ))
+
     def duplicate_candidates(self, category_id: int, since: datetime) -> list[CivicReport]:
         open_statuses = ("SUBMITTED", "UNDER_REVIEW", "NEEDS_INFORMATION", "ASSIGNED", "IN_PROGRESS", "ON_HOLD", "REOPENED")
         return list(self._session.scalars(

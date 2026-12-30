@@ -11,6 +11,7 @@ from app.routers.auth import limiter, router as auth_router
 from app.routers.health import router as health_router
 from app.routers.reports import router as reports_router
 from app.routers.admin import router as admin_router
+from app.routers.analytics import router as analytics_router
 
 
 app = FastAPI(title="Civic Issue API")
@@ -28,6 +29,7 @@ app.include_router(health_router)
 app.include_router(auth_router)
 app.include_router(reports_router)
 app.include_router(admin_router)
+app.include_router(analytics_router)
 
 
 @app.exception_handler(HTTPException)

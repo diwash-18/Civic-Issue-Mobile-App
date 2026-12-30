@@ -71,9 +71,9 @@ The project follows the master prompt phases in order. Stop after each completed
 
 ## Phase 10: Hotspots and dashboard
 
-- [ ] Implement DBSCAN/haversine from scratch and compare it with scikit-learn.
-- [ ] Build summary, category, ward, status, resolution, overdue, monthly trend and forecast endpoints.
-- [ ] Build dashboard charts and hotspot map.
+- [x] Implement DBSCAN/haversine from scratch and compare it with scikit-learn.
+- [x] Build summary, category, ward, status, resolution, overdue, monthly trend and forecast endpoints.
+- [x] Build dashboard charts and hotspot map.
 
 ## Phase 11: Quality and security
 
