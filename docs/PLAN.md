@@ -83,6 +83,6 @@ The project follows the master prompt phases in order. Stop after each completed
 
 ## Phase 12: Documentation and delivery
 
-- [ ] Update setup documentation, API docs and Mermaid diagrams.
-- [ ] Add `docs/TEST_REPORT.md`, demo script and known limitations.
-- [ ] Document Android APK/EAS Build and Google Maps API setup.
+- [x] Update setup documentation, API docs and Mermaid diagrams.
+- [x] Add `docs/TEST_REPORT.md`, demo script and known limitations.
+- [x] Document Android APK/EAS Build and Google Maps API setup.

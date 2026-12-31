@@ -1,44 +1,113 @@
 # Civic Issue Mobile App
 
-Smart Civic Issue Reporting with Predictive Analytics is a proposed civic reporting mobile application for a pilot in Chandragiri Municipality, Kathmandu, Nepal. Any municipality, ward or report records used before real approved data is available must be clearly labelled as sample data.
+An academic prototype for reporting civic issues in **Chandragiri Municipality, Kathmandu, Nepal**. The project uses React Native with Expo and a Python FastAPI/MySQL backend. All municipality areas, ward mappings, coordinates, users and reports are fictional sample data unless explicitly replaced with approved real data.
 
 ## Project documents
 
-- [`docs/Civic_Issue_Mobile_SRS.pdf`](docs/Civic_Issue_Mobile_SRS.pdf) — original requirements document.
-- [`docs/SRS.md`](docs/SRS.md) — complete Markdown text extracted from the source SRS.
-- [`docs/PLAN.md`](docs/PLAN.md) — staged build plan, Must features first.
-- [`AGENTS.md`](AGENTS.md) — concise repository guidance.
-- [`.github/copilot-instructions.md`](.github/copilot-instructions.md) — stack, structure and engineering rules.
+- [Software requirements specification](docs/SRS.md)
+- [Original SRS PDF](docs/Civic_Issue_Mobile_SRS.pdf)
+- [Build plan](docs/PLAN.md)
+- [API reference](docs/API.md)
+- [System diagrams](docs/DIAGRAMS.md)
+- [Random Forest evaluation](docs/EVALUATION.md)
+- [Test report](docs/TEST_REPORT.md)
+- [Demo and APK delivery guide](docs/DELIVERY.md)
+- [Database setup](database/README.md)
+- [Agent guidance](AGENTS.md)
+- [Copilot project instructions](.github/copilot-instructions.md)
 
-## Planned stack
+## Stack
 
-- Mobile: React Native with Expo and TypeScript.
-- Backend: Python with FastAPI.
-- Database: MySQL 8; database name: `civic_issue`.
-- Analytics: scikit-learn, pandas and NumPy.
+- Mobile: React Native, Expo SDK 58, TypeScript, React Navigation, TanStack Query, Axios, Expo Secure Store, Location and Image Picker.
+- Backend: Python 3.14, FastAPI, SQLAlchemy 2, Alembic, PyMySQL, Pydantic, JWT and Argon2.
+- Database: MySQL 8.0, database name `civic_issue`.
+- Analytics: pandas, NumPy, scikit-learn, joblib.
 
 ## Roles
 
-Citizen, Officer, Department Staff and Admin are separate roles. Department Staff screens follow the Officer workflow.
+- CITIZEN: register, submit, track, support and reopen own reports.
+- OFFICER: review, reject/merge, set priority, assign and close reports.
+- STAFF: update assigned tasks and upload progress/proof photos.
+- ADMIN: manage users and master data and review audit logs.
 
-## Current state
+## Prerequisites
 
-The backend currently contains only its FastAPI health endpoint and MySQL connectivity check. `mobile/` is intentionally empty so Expo can initialize it. No login, database models or other application features have been added.
+- Windows with PowerShell
+- Node.js 24.3+ and npm
+- Expo Go SDK 58 on the test phone
+- Python 3.14
+- MySQL 8.0
+- VS Code
 
-Backend environment settings are documented in [`backend/.env.example`](backend/.env.example). Set the local MySQL credentials in `backend/.env`; never commit `.env`.
-
-From PowerShell:
+## Backend setup
 
 ```powershell
-Set-Location backend
+Set-Location "C:\Users\Dell\Desktop\Civic Issue Mobile App\backend"
 py -m venv .venv
 .\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 Copy-Item .env.example .env
-# Set DB_PASSWORD in .env if the MySQL account requires one.
-uvicorn app.main:app --reload
+python -m alembic upgrade head
+Set-Location ..
+.\backend\.venv\Scripts\python.exe database\generate_mock_data.py
+.\backend\.venv\Scripts\python.exe database\seed.py
+Set-Location backend
+python -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
 ```
 
-Check `http://127.0.0.1:8000/api/v1/health`. It returns HTTP 503 and `database_connected: false` when the configured MySQL connection fails.
+Set `DB_PASSWORD`, `DEMO_PASSWORD` and `JWT_SECRET` in the ignored `backend/.env`. Never commit `.env`.
 
-Refer to the SRS for setup and testing details before implementation.
+Verification URLs:
+
+- Health: `http://localhost:8000/api/v1/health`
+- Swagger: `http://localhost:8000/docs`
+
+## Mobile setup
+
+Copy `mobile/.env.example` to `mobile/.env`, replace the example LAN address with `ipconfig` output, and keep `EXPO_PUBLIC_USE_MOCKS=false` for real API testing.
+
+```powershell
+Set-Location "C:\Users\Dell\Desktop\Civic Issue Mobile App\mobile"
+npm install
+npx expo start
+npx tsc --noEmit
+npx expo-doctor
+```
+
+Phone and laptop must be on the same Wi-Fi. Use the laptop LAN IP, not `localhost`, in the phone environment.
+
+For mock preview:
+
+```text
+EXPO_PUBLIC_USE_MOCKS=true
+```
+
+## Database and mock data
+
+The database name is `civic_issue`. SQLAlchemy/Alembic are the source of truth and `database/schema.sql` is kept as a reference schema.
+
+```powershell
+Set-Location "C:\Users\Dell\Desktop\Civic Issue Mobile App"
+.\backend\.venv\Scripts\python.exe database\generate_mock_data.py
+.\backend\.venv\Scripts\python.exe database\seed.py
+```
+
+The seed script refuses to run with `APP_ENV=production` and is safe to run repeatedly.
+
+## Testing
+
+```powershell
+Set-Location "C:\Users\Dell\Desktop\Civic Issue Mobile App\backend"
+.\.venv\Scripts\python.exe -m pytest -q
+
+Set-Location "..\mobile"
+npx tsc --noEmit
+npx expo-doctor
+```
+
+## Key limitations
+
+- This is an academic prototype, not a production municipal service.
+- Mock reports and ward coordinates are fictional.
+- Priority and duplicate/cluster outputs are advisory; officers decide.
+- Real push notifications are outside the Expo Go MVP.
