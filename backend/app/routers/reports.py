@@ -29,6 +29,7 @@ from app.schemas.staff import StaffStatusRequest
 from app.schemas.notifications import NotificationListResponse, NotificationResponse
 from app.models import ReportAttachment
 from app.services.report_service import ReportError, ReportService
+from app.core.uploads import sanitize_jpeg_or_png
 
 
 router = APIRouter(tags=["citizen reports"])
@@ -406,28 +407,28 @@ async def upload_proof(
         data = file.file.read()
         if len(data) > 5 * 1024 * 1024:
             raise_report_error(ReportError(413, "ATTACHMENT_TOO_LARGE", "Each photo must be 5 MB or less"))
-        import io
-        from PIL import Image
         try:
-            image = Image.open(io.BytesIO(data))
-            image.verify()
-        except Exception:
-            raise_report_error(ReportError(400, "ATTACHMENT_INVALID_IMAGE", "The uploaded file is not a valid image"))
+            sanitized_data, image_format, extension = sanitize_jpeg_or_png(data, file.content_type)
+        except ValueError as error:
+            message = str(error)
+            if "5 MB" in message:
+                raise_report_error(ReportError(413, "ATTACHMENT_TOO_LARGE", message))
+            if "JPG and PNG" in message or "does not match" in message:
+                raise_report_error(ReportError(415, "ATTACHMENT_INVALID_TYPE", message))
+            raise_report_error(ReportError(400, "ATTACHMENT_INVALID_IMAGE", message))
         from pathlib import Path
         from uuid import uuid4
         upload_dir = Path(__file__).resolve().parents[2] / "uploads"
         upload_dir.mkdir(parents=True, exist_ok=True)
-        image_format = "JPEG" if file.content_type == "image/jpeg" else "PNG"
-        filename = f"{uuid4().hex}{'.jpg' if image_format == 'JPEG' else '.png'}"
+        filename = f"{uuid4().hex}{extension}"
         target = upload_dir / filename
-        image = Image.open(io.BytesIO(data))
-        image.save(target, format=image_format)
+        target.write_bytes(sanitized_data)
         attachment = ReportAttachment(
             report_id=report_id,
             uploaded_by=user.id,
             file_path=str(target.relative_to(Path(__file__).resolve().parents[2])),
             mime_type=file.content_type,
-            size_bytes=len(data),
+            size_bytes=len(sanitized_data),
             kind="AFTER",
             created_at=__import__("datetime").datetime.now(__import__("datetime").timezone.utc),
         )

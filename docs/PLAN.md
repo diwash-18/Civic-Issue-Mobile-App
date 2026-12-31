@@ -77,9 +77,9 @@ The project follows the master prompt phases in order. Stop after each completed
 
 ## Phase 11: Quality and security
 
-- [ ] Review all endpoints for role, ownership, input and file safety.
-- [ ] Remove photo location metadata and add consent/not-for-emergency notices.
-- [ ] Test the complete report-to-closed flow for every role.
+- [x] Review all endpoints for role, ownership, input and file safety.
+- [x] Remove photo location metadata and add consent/not-for-emergency notices.
+- [x] Test the complete report-to-closed flow for every role.
 
 ## Phase 12: Documentation and delivery
 

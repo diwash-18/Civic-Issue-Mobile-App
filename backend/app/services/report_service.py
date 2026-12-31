@@ -2,7 +2,6 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from uuid import uuid4
 
-from PIL import Image
 from sqlalchemy.orm import Session
 
 from app.models import (
@@ -19,6 +18,7 @@ from app.models import (
 from app.analytics.duplicate import DuplicateDetector
 from app.analytics.priority import ForestPriority, PriorityStrategy, RulePriority
 from app.repositories.report_repository import ReportRepository
+from app.core.uploads import sanitize_jpeg_or_png
 
 
 class ReportError(Exception):
@@ -424,34 +424,27 @@ class ReportService:
         if len(self.repo.attachments(report_id)) >= 3:
             raise ReportError(409, "ATTACHMENT_LIMIT", "A report can have at most 3 photos")
         try:
-            import io
-            image = Image.open(io.BytesIO(data))
-            image.verify()
-            image = Image.open(io.BytesIO(data))
-            image_format = image.format
-            if image_format not in {"JPEG", "PNG"}:
-                raise ReportError(415, "ATTACHMENT_INVALID_TYPE", "Only JPG and PNG images are allowed")
-        except ReportError:
-            raise
-        except Exception:
-            raise ReportError(400, "ATTACHMENT_INVALID_IMAGE", "The uploaded file is not a valid image")
+            sanitized_data, image_format, extension = sanitize_jpeg_or_png(data, upload.content_type)
+        except ValueError as error:
+            message = str(error)
+            if "5 MB" in message:
+                raise ReportError(413, "ATTACHMENT_TOO_LARGE", message)
+            if "JPG and PNG" in message or "does not match" in message:
+                raise ReportError(415, "ATTACHMENT_INVALID_TYPE", message)
+            raise ReportError(400, "ATTACHMENT_INVALID_IMAGE", message)
 
         upload_dir = Path(__file__).resolve().parents[2] / "uploads"
         upload_dir.mkdir(parents=True, exist_ok=True)
-        extension = ".jpg" if image_format == "JPEG" else ".png"
         filename = f"{uuid4().hex}{extension}"
         target = upload_dir / filename
-        image = Image.open(io.BytesIO(data))
-        if "exif" in image.info:
-            image.info.pop("exif", None)
-        image.save(target, format=image_format)
+        target.write_bytes(sanitized_data)
 
         attachment = ReportAttachment(
             report_id=report_id,
             uploaded_by=user.id,
             file_path=str(target.relative_to(Path(__file__).resolve().parents[2])),
             mime_type=upload.content_type,
-            size_bytes=len(data),
+            size_bytes=len(sanitized_data),
             kind="BEFORE",
             created_at=datetime.now(timezone.utc),
         )

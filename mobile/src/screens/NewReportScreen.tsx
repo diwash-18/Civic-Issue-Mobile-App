@@ -68,6 +68,10 @@ export function NewReportScreen({ onCreated }: { onCreated: (refCode: string) =>
   return (
     <ScrollView style={styles.container} contentContainerStyle={{ padding: spacing.lg }}>
       <Text style={styles.title}>Report an issue</Text>
+      <View style={styles.notice}>
+        <Text style={styles.noticeTitle}>Before you submit</Text>
+        <Text style={styles.noticeText}>Only report civic maintenance issues. This academic prototype is not for emergencies or police dispatch. By submitting, you consent to processing the photo, location and description for this report.</Text>
+      </View>
       {createdRef ? (
         <View style={styles.success}>
           <Text style={styles.successTitle}>Report submitted</Text>
@@ -156,4 +160,7 @@ const styles = StyleSheet.create({
   duplicateRef: { color: colors.muted, fontSize: 12 },
   duplicateText: { color: colors.text, fontWeight: '800', marginVertical: spacing.xs },
   duplicateMeta: { color: colors.warning, marginBottom: spacing.sm },
+  notice: { backgroundColor: '#FFF7E8', borderRadius: 12, borderWidth: 1, borderColor: '#F3C969', padding: spacing.md, marginBottom: spacing.md },
+  noticeTitle: { color: colors.warning, fontWeight: '800', marginBottom: spacing.xs },
+  noticeText: { color: colors.text, lineHeight: 20 },
 });
